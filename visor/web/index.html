@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101112" />
+    <title>Atlas térmico del Perú</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand"><img src="/logo.svg" alt="" />Atlas térmico <span>Perú</span></div>
+      <nav id="mode">
+        <button data-action="live" class="active">Tiempo actual</button
+        ><button data-action="history">Historia</button>
+        <button data-action="monthly">Mes a mes</button>
+      </nav>
+      <div class="flex"></div>
+      <span id="status">Preparando datos</span>
+      <button
+        data-action="refresh"
+        class="icon"
+        title="Actualizar datos horarios"
+        aria-label="Actualizar"
+        data-icon="refresh"
+      ></button>
+      <button
+        data-action="save"
+        class="icon"
+        title="Guardar mapa PNG"
+        aria-label="Guardar mapa"
+        data-icon="camera"
+      ></button>
+      <button
+        data-action="help"
+        class="icon"
+        title="Guía del atlas"
+        aria-label="Guía"
+        data-icon="help"
+      ></button>
+    </header>
+    <main>
+      <section id="scene">
+        <div id="viewport">
+          <canvas id="gl" aria-label="Mapa tridimensional de temperatura" tabindex="0"></canvas>
+          <canvas id="vapor" aria-hidden="true"></canvas>
+          <canvas id="labels" aria-hidden="true"></canvas>
+          <div class="filters">
+            <div class="group" id="layer">
+              <button class="active" data-layer="0">Temperatura</button
+              ><button data-layer="1" id="change">Cambio 1 h</button
+              ><button data-layer="2">Altitud</button>
+            </div>
+            <button
+              id="cloudToggle"
+              class="tools"
+              data-action="clouds"
+              aria-pressed="true"
+              title="Mostrar u ocultar nubes térmicas"
+            >
+              <span data-icon="cloud"></span>Nubes
+            </button>
+            <button
+              class="icon tools"
+              data-icon="tune"
+              title="Ajustes del mapa"
+              aria-label="Ajustes"
+              data-action="settings"
+            ></button>
+          </div>
+          <div id="settings" hidden>
+            <label>Altura del relieve <output id="reliefText">100 %</output></label>
+            <input
+              aria-label="Altura del relieve"
+              id="relief"
+              type="range"
+              min="0"
+              max="180"
+              value="100"
+            />
+            <label for="density">Densidad de nubes <output id="densityText">68 %</output></label>
+            <input id="density" type="range" min="0" max="100" value="68" />
+            <label><input type="checkbox" id="moving" checked /> Animar nubes y transiciones</label>
+            <label
+              ><input type="checkbox" id="lines" checked />
+              <span id="lineText">Isotermas cada 5 °C</span></label
+            >
+            <label><input type="checkbox" id="borders" checked /> Límites regionales</label>
+            <label><input type="checkbox" id="tags" checked /> Nombres de ciudades</label>
+            <label><input type="checkbox" id="points" /> Puntos de consulta</label>
+          </div>
+          <div class="rightTools">
+            <button class="compass" data-action="north" title="Orientar al norte" aria-label="Norte">
+              <b>N</b
+              ><svg width="22" height="26" viewBox="0 0 22 26">
+                <path fill="#d49c7d" d="M11 1 4 20 11 15Z" />
+                <path fill="#eee3d7" d="M11 1 18 20 11 15Z" />
+              </svg>
+            </button>
+            <div class="group stack">
+              <button class="icon" data-action="plus" data-icon="plus" title="Acercar"></button
+              ><button class="icon" data-action="minus" data-icon="minus" title="Alejar"></button>
+            </div>
+            <div class="group stack">
+              <button class="icon active" data-action="pan" data-icon="pan" title="Desplazar"></button
+              ><button
+                class="icon"
+                data-action="rotate"
+                data-icon="orbit"
+                title="Girar e inclinar"
+              ></button
+              ><button class="icon" data-action="home" data-icon="home" title="Restablecer vista"></button>
+            </div>
+            <button class="icon tools" data-action="full" data-icon="full" title="Ampliar mapa"></button>
+          </div>
+          <button id="back" hidden data-action="country">← Perú</button>
+          <button id="projected" hidden data-action="forecast"></button>
+          <div id="legend">
+            <div class="row"><strong></strong><small></small></div>
+            <div id="ramp"></div>
+            <div id="ticks"></div>
+            <div id="ends"></div>
+          </div>
+          <div id="tips">Arrastra para mover · Botón derecho para girar</div>
+          <div id="hover" hidden></div>
+          <div id="loading">Preparando el terreno…</div>
+        </div>
+        <div id="time">
+          <div class="transport">
+            <button data-action="prev" class="icon" title="Anterior" data-icon="prev"></button>
+            <button id="play" data-action="play" aria-label="Reproducir" data-icon="play"></button>
+            <button data-action="next" class="icon" title="Siguiente" data-icon="next"></button>
+          </div>
+          <div id="date"><strong></strong><small></small></div>
+          <div class="track">
+            <div class="row">
+              <span id="trackTitle"></span
+              ><select hidden id="period" aria-label="Periodo histórico"></select>
+            </div>
+            <div id="strip" aria-hidden="true"></div>
+            <output id="seekPreview" hidden></output>
+            <input type="range" id="slider" aria-label="Tiempo" min="0" max="24" value="24" />
+            <div id="timeTicks"></div>
+          </div>
+          <div class="speed">
+            <select id="speed" aria-label="Velocidad de reproducción">
+              <option value=".5">0,5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+              <option value="4">4×</option>
+            </select>
+            <button id="latest" data-action="latest">Último</button>
+          </div>
+        </div>
+      </section>
+      <aside id="places">
+        <div id="details">
+          <div class="group" id="scope">
+            <button class="active" data-action="country">Perú</button
+            ><button data-action="region">Región</button><button data-action="city">Ciudad</button>
+          </div>
+          <div class="row">
+            <button class="name" data-action="list">
+              <span id="location">Perú</span><span data-icon="down"></span>
+            </button>
+            <div class="group small">
+              <button
+                class="icon"
+                data-action="compare"
+                data-icon="compare"
+                title="Comparar con otra localidad"
+              ></button
+              ><button class="icon" data-action="csv" data-icon="download" title="Exportar CSV"></button>
+            </div>
+          </div>
+          <div id="source" class="muted"></div>
+          <div class="row reading">
+            <strong id="temperature">—</strong>
+            <div id="delta"></div>
+          </div>
+          <div class="row"><strong id="evolution"></strong><small id="extent"></small></div>
+          <div id="chart"></div>
+          <div id="summary" class="row"></div>
+          <div id="comparison" hidden></div>
+          <div id="climate" hidden></div>
+        </div>
+        <section id="directory">
+          <div class="row">
+            <h3 id="dirTitle">Regiones</h3>
+            <button class="subtle" data-action="list">Buscar todas</button>
+          </div>
+          <label class="find"
+            ><span data-icon="search"></span
+            ><input
+              id="filter"
+              type="search"
+              aria-label="Filtrar localidades"
+              placeholder="Ciudad, distrito o región"
+          /></label>
+          <select id="province" hidden aria-label="Provincia"></select>
+          <div id="nearby"></div>
+        </section>
+        <footer id="credits"></footer>
+      </aside>
+      <aside id="network">
+        <div class="row">
+          <h2><span data-icon="network"></span>Transformer</h2>
+          <button class="subtle" data-action="expand" id="expand">Ampliar ↗</button>
+        </div>
+        <div class="row muted" id="networkLocation"></div>
+        <div id="steps"></div>
+        <details id="method">
+          <summary>Cómo se entrenó <span id="score"></span><span data-icon="down"></span></summary>
+          <div id="methodText"></div>
+        </details>
+      </aside>
+    </main>
+    <dialog id="cities">
+      <div class="row">
+        <h2 id="listTitle">Localidades</h2>
+        <button class="icon" data-action="close" data-icon="close" aria-label="Cerrar"></button>
+      </div>
+      <div class="row">
+        <input
+          type="search"
+          placeholder="Buscar ciudad o región"
+          id="search"
+          aria-label="Buscar ciudad o región"
+        /><select id="sort" aria-label="Orden">
+          <option value="0">A – Z</option>
+          <option value="-1">Más calor</option>
+          <option value="1">Más frío</option>
+        </select>
+      </div>
+      <div class="row" id="catalogTools">
+        <select id="regionFilter" aria-label="Región"></select>
+        <button data-action="whole" class="subtle">Ver región completa</button>
+      </div>
+      <div id="rows"></div>
+    </dialog>
+    <dialog id="help">
+      <div class="row">
+        <h2>Guía del atlas</h2>
+        <button class="icon" data-action="close" data-icon="close" aria-label="Cerrar"></button>
+      </div>
+      <p>
+        Haz clic en el terreno para aislar una región o en una localidad para abrir su entorno. En Puno
+        puedes explorar las 110 capitales distritales por provincia o volver a Región para verlas juntas.
+      </p>
+      <p>
+        <b>Desplazar y girar.</b> Arrastra con el botón izquierdo para trasladar el mapa. Usa el botón
+        derecho, Mayús + arrastrar o el control de giro para orbitar. La rueda acerca hacia el puntero. En
+        pantalla táctil usa dos dedos para ampliar.
+      </p>
+      <p>
+        <b>Leer el mapa.</b> Las nubes pasan de azul frío a arena templada y rojo cálido. Su movimiento es
+        ilustrativo y no mide viento, humo ni nubosidad. Las líneas unen puntos de igual valor. El
+        sombreado describe el relieve. Pasa el puntero sobre el mapa para leer cifras. Los ajustes permiten
+        variar la altura o ver en plano.
+      </p>
+      <p>
+        <b>Transformer.</b> Avanza en el tiempo para desplazar la ventana de 12 pasos. Pasa el puntero por
+        las dos filas de atención para leer sus pesos. El pronóstico horario estima la hora siguiente. En
+        Historia, la red usa los 12 meses hasta el cierre seleccionado y estima el mes siguiente. Pulsa Ver
+        en mapa para alternar entre la proyección y los datos de origen.
+      </p>
+      <p>
+        <b>Historia.</b> Se comparan meses equivalentes o años completos. La anomalía resta la media de
+        1991–2020. La cuadrícula de NASA POWER se interpola y ajusta por altitud. Sus estimaciones y las
+        lecturas horarias de Open-Meteo tienen distintas escalas.
+      </p>
+      <p>
+        <b>Ciudad.</b> Se aplica la temperatura del punto de consulta a la zona edificada identificada por
+        ESA WorldCover 2021. No se estima la temperatura de cada calle.
+      </p>
+      <p>
+        <b>Atajos.</b> Espacio reproduce, las flechas cambian de periodo, R centra, 1–3 cambia de capa y F
+        amplía el mapa.
+      </p>
+    </dialog>
+    <div id="notice" role="status" hidden></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+simulation:
+  width: 64
+  height: 64
+  dx_m: 10000
+  dy_m: 10000
+  dt_s: 3600
+  steps: 24
+  capacity: 1200000
+  conductivity: 0.8
+  temperature_kelvin: 291.0
+  q_net: 60.0
+  seed: 42
+
+transformer:
+  patch_size: 8
+  d_model: 96
+  spatial_heads: 4
+  temporal_heads: 4
+  spatial_layers: 2
+  temporal_layers: 2
+  dropout: 0.1
+  learning_rate: 0.0003
+  batch_size: 4
+  epochs: 20
+  window_size: 8
+
+evaluation:
+  horizons_hours: [24, 48, 72]
+  chrono_split:
+    train: 0.70
+    validation: 0.15
+

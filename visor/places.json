@@ -1,0 +1,4516 @@
+{
+ "places": [
+  {
+   "code": "010101",
+   "region": 0,
+   "name": "Chachapoyas",
+   "district": "Chachapoyas",
+   "province": "Chachapoyas",
+   "kind": "Ciudad",
+   "lat": -6.23,
+   "lon": -77.87
+  },
+  {
+   "code": "020101",
+   "region": 1,
+   "name": "Huaraz",
+   "district": "Huaraz",
+   "province": "Huaraz",
+   "kind": "Ciudad",
+   "lat": -9.53,
+   "lon": -77.53
+  },
+  {
+   "code": "030101",
+   "region": 2,
+   "name": "Abancay",
+   "district": "Abancay",
+   "province": "Abancay",
+   "kind": "Ciudad",
+   "lat": -13.64,
+   "lon": -72.88
+  },
+  {
+   "code": "040101",
+   "region": 3,
+   "name": "Arequipa",
+   "district": "Arequipa",
+   "province": "Arequipa",
+   "kind": "Ciudad",
+   "lat": -16.4,
+   "lon": -71.54
+  },
+  {
+   "code": "050101",
+   "region": 4,
+   "name": "Ayacucho",
+   "district": "Ayacucho",
+   "province": "Huamanga",
+   "kind": "Ciudad",
+   "lat": -13.16,
+   "lon": -74.22
+  },
+  {
+   "code": "060101",
+   "region": 5,
+   "name": "Cajamarca",
+   "district": "Cajamarca",
+   "province": "Cajamarca",
+   "kind": "Ciudad",
+   "lat": -7.16,
+   "lon": -78.51
+  },
+  {
+   "code": "070101",
+   "region": 6,
+   "name": "Callao",
+   "district": "Callao",
+   "province": "Callao",
+   "kind": "Ciudad",
+   "lat": -12.06,
+   "lon": -77.13
+  },
+  {
+   "code": "080101",
+   "region": 7,
+   "name": "Cusco",
+   "district": "Cusco",
+   "province": "Cusco",
+   "kind": "Ciudad",
+   "lat": -13.53,
+   "lon": -71.97
+  },
+  {
+   "code": "090101",
+   "region": 8,
+   "name": "Huancavelica",
+   "district": "Huancavelica",
+   "province": "Huancavelica",
+   "kind": "Ciudad",
+   "lat": -12.79,
+   "lon": -74.97
+  },
+  {
+   "code": "100101",
+   "region": 9,
+   "name": "Huánuco",
+   "district": "Huánuco",
+   "province": "Huánuco",
+   "kind": "Ciudad",
+   "lat": -9.93,
+   "lon": -76.24
+  },
+  {
+   "code": "110101",
+   "region": 10,
+   "name": "Ica",
+   "district": "Ica",
+   "province": "Ica",
+   "kind": "Ciudad",
+   "lat": -14.07,
+   "lon": -75.73
+  },
+  {
+   "code": "120101",
+   "region": 11,
+   "name": "Huancayo",
+   "district": "Huancayo",
+   "province": "Huancayo",
+   "kind": "Ciudad",
+   "lat": -12.07,
+   "lon": -75.21
+  },
+  {
+   "code": "130101",
+   "region": 12,
+   "name": "Trujillo",
+   "district": "Trujillo",
+   "province": "Trujillo",
+   "kind": "Ciudad",
+   "lat": -8.11,
+   "lon": -79.03
+  },
+  {
+   "code": "140101",
+   "region": 13,
+   "name": "Chiclayo",
+   "district": "Chiclayo",
+   "province": "Chiclayo",
+   "kind": "Ciudad",
+   "lat": -6.77,
+   "lon": -79.84
+  },
+  {
+   "code": "150101",
+   "region": 14,
+   "name": "Lima",
+   "district": "Lima",
+   "province": "Lima",
+   "kind": "Ciudad",
+   "lat": -12.05,
+   "lon": -77.04
+  },
+  {
+   "code": "160101",
+   "region": 15,
+   "name": "Iquitos",
+   "district": "Iquitos",
+   "province": "Maynas",
+   "kind": "Ciudad",
+   "lat": -3.75,
+   "lon": -73.25
+  },
+  {
+   "code": "170101",
+   "region": 16,
+   "name": "Puerto Maldonado",
+   "district": "Tambopata",
+   "province": "Tambopata",
+   "kind": "Pueblo",
+   "lat": -12.59,
+   "lon": -69.19
+  },
+  {
+   "code": "180101",
+   "region": 17,
+   "name": "Moquegua",
+   "district": "Moquegua",
+   "province": "Mariscal Nieto",
+   "kind": "Ciudad",
+   "lat": -17.19,
+   "lon": -70.94
+  },
+  {
+   "code": "190101",
+   "region": 18,
+   "name": "Cerro de Pasco",
+   "district": "Chaupimarca",
+   "province": "Pasco",
+   "kind": "Ciudad",
+   "lat": -10.68,
+   "lon": -76.26
+  },
+  {
+   "code": "200101",
+   "region": 19,
+   "name": "Piura",
+   "district": "Piura",
+   "province": "Piura",
+   "kind": "Ciudad",
+   "lat": -5.19,
+   "lon": -80.63
+  },
+  {
+   "code": "210101",
+   "region": 20,
+   "name": "Puno",
+   "district": "Puno",
+   "province": "Puno",
+   "kind": "Ciudad",
+   "lat": -15.84,
+   "lon": -70.02
+  },
+  {
+   "code": "220101",
+   "region": 21,
+   "name": "Moyobamba",
+   "district": "Moyobamba",
+   "province": "Moyobamba",
+   "kind": "Ciudad",
+   "lat": -6.03,
+   "lon": -76.97
+  },
+  {
+   "code": "230101",
+   "region": 22,
+   "name": "Tacna",
+   "district": "Tacna",
+   "province": "Tacna",
+   "kind": "Ciudad",
+   "lat": -18.01,
+   "lon": -70.25
+  },
+  {
+   "code": "240101",
+   "region": 23,
+   "name": "Tumbes",
+   "district": "Tumbes",
+   "province": "Tumbes",
+   "kind": "Ciudad",
+   "lat": -3.57,
+   "lon": -80.45
+  },
+  {
+   "code": "250101",
+   "region": 24,
+   "name": "Pucallpa",
+   "district": "Calleria",
+   "province": "Coronel Portillo",
+   "kind": "Ciudad",
+   "lat": -8.38,
+   "lon": -74.55
+  },
+  {
+   "code": "010201",
+   "region": 0,
+   "name": "Bagua",
+   "district": "Bagua",
+   "province": "Bagua",
+   "kind": "Ciudad",
+   "lat": -5.63889,
+   "lon": -78.53111
+  },
+  {
+   "code": "010301",
+   "region": 0,
+   "name": "Jumbilla",
+   "district": "Jumbilla",
+   "province": "Bongará",
+   "kind": "Villa",
+   "lat": -5.90444,
+   "lon": -77.79778
+  },
+  {
+   "code": "010401",
+   "region": 0,
+   "name": "Santa María de Nieva",
+   "district": "Nieva",
+   "province": "Condorcanqui",
+   "kind": "Villa",
+   "lat": -4.59222,
+   "lon": -77.86444
+  },
+  {
+   "code": "010501",
+   "region": 0,
+   "name": "Lámud",
+   "district": "Lámud",
+   "province": "Luya",
+   "kind": "Ciudad",
+   "lat": -6.13917,
+   "lon": -77.95222
+  },
+  {
+   "code": "010601",
+   "region": 0,
+   "name": "Mendoza",
+   "district": "San Nicolás",
+   "province": "Rodríguez de Mendoza",
+   "kind": "Ciudad",
+   "lat": -6.39528,
+   "lon": -77.48222
+  },
+  {
+   "code": "010701",
+   "region": 0,
+   "name": "Bagua Grande",
+   "district": "Bagua Grande",
+   "province": "Utcubamba",
+   "kind": "Ciudad",
+   "lat": -5.75472,
+   "lon": -78.44278
+  },
+  {
+   "code": "020201",
+   "region": 1,
+   "name": "Aija",
+   "district": "Aija",
+   "province": "Aija",
+   "kind": "Ciudad",
+   "lat": -9.78028,
+   "lon": -77.61056
+  },
+  {
+   "code": "020301",
+   "region": 1,
+   "name": "Llamellín",
+   "district": "Llamellín",
+   "province": "Antonio Raymondi",
+   "kind": "Ciudad",
+   "lat": -9.10083,
+   "lon": -77.01694
+  },
+  {
+   "code": "020401",
+   "region": 1,
+   "name": "Chacas",
+   "district": "Chacas",
+   "province": "Asunción",
+   "kind": "Pueblo",
+   "lat": -9.16222,
+   "lon": -77.36583
+  },
+  {
+   "code": "020501",
+   "region": 1,
+   "name": "Chiquián",
+   "district": "Chiquián",
+   "province": "Bolognesi",
+   "kind": "Ciudad",
+   "lat": -10.15194,
+   "lon": -77.15639
+  },
+  {
+   "code": "020601",
+   "region": 1,
+   "name": "Carhuaz",
+   "district": "Carhuaz",
+   "province": "Carhuaz",
+   "kind": "Ciudad",
+   "lat": -9.28139,
+   "lon": -77.64667
+  },
+  {
+   "code": "020701",
+   "region": 1,
+   "name": "San Luis",
+   "district": "San Luis",
+   "province": "Carlos Fermín Fitzcarrald",
+   "kind": "Villa",
+   "lat": -9.09417,
+   "lon": -77.32889
+  },
+  {
+   "code": "020801",
+   "region": 1,
+   "name": "Casma",
+   "district": "Casma",
+   "province": "Casma",
+   "kind": "Ciudad",
+   "lat": -9.47583,
+   "lon": -78.30639
+  },
+  {
+   "code": "020901",
+   "region": 1,
+   "name": "Corongo",
+   "district": "Corongo",
+   "province": "Corongo",
+   "kind": "Ciudad",
+   "lat": -8.57083,
+   "lon": -77.89889
+  },
+  {
+   "code": "021001",
+   "region": 1,
+   "name": "Huari",
+   "district": "Huari",
+   "province": "Huari",
+   "kind": "Villa",
+   "lat": -9.34722,
+   "lon": -77.17083
+  },
+  {
+   "code": "021101",
+   "region": 1,
+   "name": "Huarmey",
+   "district": "Huarmey",
+   "province": "Huarmey",
+   "kind": "Ciudad",
+   "lat": -10.06889,
+   "lon": -78.15167
+  },
+  {
+   "code": "021201",
+   "region": 1,
+   "name": "Caraz",
+   "district": "Caraz",
+   "province": "Huaylas",
+   "kind": "Ciudad",
+   "lat": -9.04861,
+   "lon": -77.80472
+  },
+  {
+   "code": "021301",
+   "region": 1,
+   "name": "Piscobamba",
+   "district": "Piscobamba",
+   "province": "Mariscal Luzuriaga",
+   "kind": "Ciudad",
+   "lat": -8.865,
+   "lon": -77.35778
+  },
+  {
+   "code": "021401",
+   "region": 1,
+   "name": "Ocros",
+   "district": "Ocros",
+   "province": "Ocros",
+   "kind": "Ciudad",
+   "lat": -10.40333,
+   "lon": -77.39667
+  },
+  {
+   "code": "021501",
+   "region": 1,
+   "name": "Cabana",
+   "district": "Cabana",
+   "province": "Pallasca",
+   "kind": "Ciudad",
+   "lat": -8.39306,
+   "lon": -78.00889
+  },
+  {
+   "code": "021601",
+   "region": 1,
+   "name": "Pomabamba",
+   "district": "Pomabamba",
+   "province": "Pomabamba",
+   "kind": "Ciudad",
+   "lat": -8.82111,
+   "lon": -77.46028
+  },
+  {
+   "code": "021701",
+   "region": 1,
+   "name": "Recuay",
+   "district": "Recuay",
+   "province": "Recuay",
+   "kind": "Ciudad",
+   "lat": -9.72167,
+   "lon": -77.45639
+  },
+  {
+   "code": "021801",
+   "region": 1,
+   "name": "Chimbote",
+   "district": "Chimbote",
+   "province": "Santa",
+   "kind": "Ciudad",
+   "lat": -9.04167,
+   "lon": -78.60778
+  },
+  {
+   "code": "021901",
+   "region": 1,
+   "name": "Sihuas",
+   "district": "Sihuas",
+   "province": "Sihuas",
+   "kind": "Ciudad",
+   "lat": -8.55444,
+   "lon": -77.63083
+  },
+  {
+   "code": "022001",
+   "region": 1,
+   "name": "Yungay",
+   "district": "Yungay",
+   "province": "Yungay",
+   "kind": "Ciudad",
+   "lat": -9.14,
+   "lon": -77.74472
+  },
+  {
+   "code": "030201",
+   "region": 2,
+   "name": "Andahuaylas",
+   "district": "Andahuaylas",
+   "province": "Andahuaylas",
+   "kind": "Ciudad",
+   "lat": -13.65611,
+   "lon": -73.38972
+  },
+  {
+   "code": "030301",
+   "region": 2,
+   "name": "Antabamba",
+   "district": "Antabamba",
+   "province": "Antabamba",
+   "kind": "Ciudad",
+   "lat": -14.36528,
+   "lon": -72.87722
+  },
+  {
+   "code": "030401",
+   "region": 2,
+   "name": "Chalhuanca",
+   "district": "Chalhuanca",
+   "province": "Aymaraes",
+   "kind": "Ciudad",
+   "lat": -14.29444,
+   "lon": -73.24472
+  },
+  {
+   "code": "030501",
+   "region": 2,
+   "name": "Tambobamba",
+   "district": "Tambobamba",
+   "province": "Cotabambas",
+   "kind": "Ciudad",
+   "lat": -13.94611,
+   "lon": -72.17472
+  },
+  {
+   "code": "030601",
+   "region": 2,
+   "name": "Chincheros",
+   "district": "Chincheros",
+   "province": "Chincheros",
+   "kind": "Villa",
+   "lat": -13.51833,
+   "lon": -73.72278
+  },
+  {
+   "code": "030701",
+   "region": 2,
+   "name": "Chuquibambilla",
+   "district": "Chuquibambilla",
+   "province": "Grau",
+   "kind": "Ciudad",
+   "lat": -14.105,
+   "lon": -72.70778
+  },
+  {
+   "code": "040201",
+   "region": 3,
+   "name": "Camaná",
+   "district": "Camaná",
+   "province": "Camaná",
+   "kind": "Ciudad",
+   "lat": -16.62472,
+   "lon": -72.71139
+  },
+  {
+   "code": "040301",
+   "region": 3,
+   "name": "Caravelí",
+   "district": "Caravelí",
+   "province": "Caravelí",
+   "kind": "Ciudad",
+   "lat": -15.7725,
+   "lon": -73.36583
+  },
+  {
+   "code": "040401",
+   "region": 3,
+   "name": "Aplao",
+   "district": "Aplao",
+   "province": "Castilla",
+   "kind": "Ciudad",
+   "lat": -16.07611,
+   "lon": -72.49222
+  },
+  {
+   "code": "040501",
+   "region": 3,
+   "name": "Chivay",
+   "district": "Chivay",
+   "province": "Caylloma",
+   "kind": "Pueblo",
+   "lat": -15.64028,
+   "lon": -71.60361
+  },
+  {
+   "code": "040601",
+   "region": 3,
+   "name": "Chuquibamba",
+   "district": "Chuquibamba",
+   "province": "Condesuyos",
+   "kind": "Ciudad",
+   "lat": -15.83944,
+   "lon": -72.65167
+  },
+  {
+   "code": "040701",
+   "region": 3,
+   "name": "Mollendo",
+   "district": "Mollendo",
+   "province": "Islay",
+   "kind": "Ciudad",
+   "lat": -17.02917,
+   "lon": -72.01639
+  },
+  {
+   "code": "040801",
+   "region": 3,
+   "name": "Cotahuasi",
+   "district": "Cotahuasi",
+   "province": "La Unión",
+   "kind": "Ciudad",
+   "lat": -15.21278,
+   "lon": -72.88944
+  },
+  {
+   "code": "050201",
+   "region": 4,
+   "name": "Cangallo",
+   "district": "Cangallo",
+   "province": "Cangallo",
+   "kind": "Ciudad",
+   "lat": -13.62917,
+   "lon": -74.14389
+  },
+  {
+   "code": "050301",
+   "region": 4,
+   "name": "Huanca Sancos",
+   "district": "Sancos",
+   "province": "Huanca Sancos",
+   "kind": "Ciudad",
+   "lat": -13.91972,
+   "lon": -74.33417
+  },
+  {
+   "code": "050401",
+   "region": 4,
+   "name": "Huanta",
+   "district": "Huanta",
+   "province": "Huanta",
+   "kind": "Ciudad",
+   "lat": -12.93944,
+   "lon": -74.24806
+  },
+  {
+   "code": "050501",
+   "region": 4,
+   "name": "San Miguel",
+   "district": "San Miguel",
+   "province": "La Mar",
+   "kind": "Ciudad",
+   "lat": -13.01278,
+   "lon": -73.98111
+  },
+  {
+   "code": "050601",
+   "region": 4,
+   "name": "Puquio",
+   "district": "Puquio",
+   "province": "Lucanas",
+   "kind": "Ciudad",
+   "lat": -14.69417,
+   "lon": -74.12444
+  },
+  {
+   "code": "050701",
+   "region": 4,
+   "name": "Coracora",
+   "district": "Coracora",
+   "province": "Parinacochas",
+   "kind": "Ciudad",
+   "lat": -15.01694,
+   "lon": -73.78139
+  },
+  {
+   "code": "050801",
+   "region": 4,
+   "name": "Pausa",
+   "district": "Pausa",
+   "province": "Páucar del Sara Sara",
+   "kind": "Villa",
+   "lat": -15.27861,
+   "lon": -73.34417
+  },
+  {
+   "code": "050901",
+   "region": 4,
+   "name": "Querobamba",
+   "district": "Querobamba",
+   "province": "Sucre",
+   "kind": "Ciudad",
+   "lat": -14.01167,
+   "lon": -73.83861
+  },
+  {
+   "code": "051001",
+   "region": 4,
+   "name": "Huancapi",
+   "district": "Huancapi",
+   "province": "Víctor Fajardo",
+   "kind": "Ciudad",
+   "lat": -13.75222,
+   "lon": -74.06667
+  },
+  {
+   "code": "051101",
+   "region": 4,
+   "name": "Vilcas Huamán",
+   "district": "Vilcas Huamán",
+   "province": "Vilcas Huamán",
+   "kind": "Villa",
+   "lat": -13.6525,
+   "lon": -73.95389
+  },
+  {
+   "code": "060201",
+   "region": 5,
+   "name": "Cajabamba",
+   "district": "Cajabamba",
+   "province": "Cajabamba",
+   "kind": "Ciudad",
+   "lat": -7.62306,
+   "lon": -78.04611
+  },
+  {
+   "code": "060301",
+   "region": 5,
+   "name": "Celendín",
+   "district": "Celendín",
+   "province": "Celendín",
+   "kind": "Ciudad",
+   "lat": -6.86694,
+   "lon": -78.14306
+  },
+  {
+   "code": "060401",
+   "region": 5,
+   "name": "Chota",
+   "district": "Chota",
+   "province": "Chota",
+   "kind": "Ciudad",
+   "lat": -6.55972,
+   "lon": -78.64694
+  },
+  {
+   "code": "060501",
+   "region": 5,
+   "name": "Contumazá",
+   "district": "Contumazá",
+   "province": "Contumazá",
+   "kind": "Ciudad",
+   "lat": -7.36667,
+   "lon": -78.80528
+  },
+  {
+   "code": "060601",
+   "region": 5,
+   "name": "Cutervo",
+   "district": "Cutervo",
+   "province": "Cutervo",
+   "kind": "Ciudad",
+   "lat": -6.37722,
+   "lon": -78.81806
+  },
+  {
+   "code": "060701",
+   "region": 5,
+   "name": "Bambamarca",
+   "district": "Bambamarca",
+   "province": "Hualgayoc",
+   "kind": "Ciudad",
+   "lat": -6.67972,
+   "lon": -78.51889
+  },
+  {
+   "code": "060801",
+   "region": 5,
+   "name": "Jaén",
+   "district": "Jaén",
+   "province": "Jaén",
+   "kind": "Ciudad",
+   "lat": -5.70889,
+   "lon": -78.80917
+  },
+  {
+   "code": "060901",
+   "region": 5,
+   "name": "San Ignacio",
+   "district": "San Ignacio",
+   "province": "San Ignacio",
+   "kind": "Ciudad",
+   "lat": -5.14611,
+   "lon": -79.00472
+  },
+  {
+   "code": "061001",
+   "region": 5,
+   "name": "San Marcos",
+   "district": "Pedro Gálvez",
+   "province": "San Marcos",
+   "kind": "Ciudad",
+   "lat": -7.33583,
+   "lon": -78.17
+  },
+  {
+   "code": "061101",
+   "region": 5,
+   "name": "San Miguel de Pallaques",
+   "district": "San Miguel",
+   "province": "San Miguel",
+   "kind": "Ciudad",
+   "lat": -7.0,
+   "lon": -78.85
+  },
+  {
+   "code": "061201",
+   "region": 5,
+   "name": "San Pablo",
+   "district": "San Pablo",
+   "province": "San Pablo",
+   "kind": "Villa",
+   "lat": -7.11861,
+   "lon": -78.82333
+  },
+  {
+   "code": "061301",
+   "region": 5,
+   "name": "Santa Cruz de Succhabamba",
+   "district": "Santa Cruz",
+   "province": "Santa Cruz",
+   "kind": "Ciudad",
+   "lat": -6.62583,
+   "lon": -78.94417
+  },
+  {
+   "code": "080201",
+   "region": 7,
+   "name": "Acomayo",
+   "district": "Acomayo",
+   "province": "Acomayo",
+   "kind": "Villa",
+   "lat": -13.91944,
+   "lon": -71.68361
+  },
+  {
+   "code": "080301",
+   "region": 7,
+   "name": "Anta",
+   "district": "Anta",
+   "province": "Anta",
+   "kind": "Pueblo",
+   "lat": -13.45778,
+   "lon": -72.1475
+  },
+  {
+   "code": "080401",
+   "region": 7,
+   "name": "Calca",
+   "district": "Calca",
+   "province": "Calca",
+   "kind": "Ciudad",
+   "lat": -13.32111,
+   "lon": -71.95556
+  },
+  {
+   "code": "080501",
+   "region": 7,
+   "name": "Yanaoca",
+   "district": "Yanaoca",
+   "province": "Canas",
+   "kind": "Villa",
+   "lat": -14.21667,
+   "lon": -71.43222
+  },
+  {
+   "code": "080601",
+   "region": 7,
+   "name": "Sicuani",
+   "district": "Sicuani",
+   "province": "Canchis",
+   "kind": "Ciudad",
+   "lat": -14.23806,
+   "lon": -71.23083
+  },
+  {
+   "code": "080701",
+   "region": 7,
+   "name": "Santo Tomás",
+   "district": "Santo Tomás",
+   "province": "Chumbivilcas",
+   "kind": "Villa",
+   "lat": -14.45333,
+   "lon": -72.08222
+  },
+  {
+   "code": "080801",
+   "region": 7,
+   "name": "Yauri",
+   "district": "Espinar",
+   "province": "Espinar",
+   "kind": "Villa",
+   "lat": -14.79306,
+   "lon": -71.41333
+  },
+  {
+   "code": "080901",
+   "region": 7,
+   "name": "Quillabamba",
+   "district": "Santa Ana",
+   "province": "La Convención",
+   "kind": "Ciudad",
+   "lat": -12.86278,
+   "lon": -72.69333
+  },
+  {
+   "code": "081001",
+   "region": 7,
+   "name": "Paruro",
+   "district": "Paruro",
+   "province": "Paruro",
+   "kind": "Villa",
+   "lat": -13.76167,
+   "lon": -71.84778
+  },
+  {
+   "code": "081101",
+   "region": 7,
+   "name": "Paucartambo",
+   "district": "Paucartambo",
+   "province": "Paucartambo",
+   "kind": "Pueblo",
+   "lat": -13.31778,
+   "lon": -71.59667
+  },
+  {
+   "code": "081201",
+   "region": 7,
+   "name": "Urcos",
+   "district": "Urcos",
+   "province": "Quispicanchi",
+   "kind": "Pueblo",
+   "lat": -13.68778,
+   "lon": -71.62528
+  },
+  {
+   "code": "081301",
+   "region": 7,
+   "name": "Urubamba",
+   "district": "Urubamba",
+   "province": "Urubamba",
+   "kind": "Ciudad",
+   "lat": -13.30556,
+   "lon": -72.11611
+  },
+  {
+   "code": "090201",
+   "region": 8,
+   "name": "Acobamba",
+   "district": "Acobamba",
+   "province": "Acobamba",
+   "kind": "Ciudad",
+   "lat": -12.84306,
+   "lon": -74.56917
+  },
+  {
+   "code": "090301",
+   "region": 8,
+   "name": "Lircay",
+   "district": "Lircay",
+   "province": "Angaraes",
+   "kind": "Ciudad",
+   "lat": -12.98278,
+   "lon": -74.71833
+  },
+  {
+   "code": "090401",
+   "region": 8,
+   "name": "Castrovirreyna",
+   "district": "Castrovirreyna",
+   "province": "Castrovirreyna",
+   "kind": "Ciudad",
+   "lat": -13.28333,
+   "lon": -75.31833
+  },
+  {
+   "code": "090501",
+   "region": 8,
+   "name": "Churcampa",
+   "district": "Churcampa",
+   "province": "Churcampa",
+   "kind": "Ciudad",
+   "lat": -12.73917,
+   "lon": -74.38722
+  },
+  {
+   "code": "090601",
+   "region": 8,
+   "name": "Huaytara",
+   "district": "Huaytará",
+   "province": "Huaytará",
+   "kind": "Ciudad",
+   "lat": -13.60472,
+   "lon": -75.35306
+  },
+  {
+   "code": "090701",
+   "region": 8,
+   "name": "Pampas",
+   "district": "Pampas",
+   "province": "Tayacaja",
+   "kind": "Ciudad",
+   "lat": -12.39917,
+   "lon": -74.86833
+  },
+  {
+   "code": "100201",
+   "region": 9,
+   "name": "Ambo",
+   "district": "Ambo",
+   "province": "Ambo",
+   "kind": "Ciudad",
+   "lat": -10.12917,
+   "lon": -76.20444
+  },
+  {
+   "code": "100301",
+   "region": 9,
+   "name": "La Unión",
+   "district": "La Unión",
+   "province": "Dos de Mayo",
+   "kind": "Ciudad",
+   "lat": -9.83778,
+   "lon": -76.80361
+  },
+  {
+   "code": "100401",
+   "region": 9,
+   "name": "Huacaybamba",
+   "district": "Huacaybamba",
+   "province": "Huacaybamba",
+   "kind": "Villa",
+   "lat": -9.03806,
+   "lon": -76.9525
+  },
+  {
+   "code": "100501",
+   "region": 9,
+   "name": "Llata",
+   "district": "Llata",
+   "province": "Huamalíes",
+   "kind": "Ciudad",
+   "lat": -9.54972,
+   "lon": -76.81861
+  },
+  {
+   "code": "100601",
+   "region": 9,
+   "name": "Tingo María",
+   "district": "Rupa-Rupa",
+   "province": "Leoncio Prado",
+   "kind": "Ciudad",
+   "lat": -9.29806,
+   "lon": -76.00056
+  },
+  {
+   "code": "100701",
+   "region": 9,
+   "name": "Huacrachuco",
+   "district": "Huacrachuco",
+   "province": "Marañón",
+   "kind": "Villa",
+   "lat": -8.60472,
+   "lon": -77.14917
+  },
+  {
+   "code": "100801",
+   "region": 9,
+   "name": "Panao",
+   "district": "Panao",
+   "province": "Pachitea",
+   "kind": "Ciudad",
+   "lat": -9.8975,
+   "lon": -75.99417
+  },
+  {
+   "code": "100901",
+   "region": 9,
+   "name": "Puerto Inca",
+   "district": "Puerto Inca",
+   "province": "Puerto Inca",
+   "kind": "Villa",
+   "lat": -9.37889,
+   "lon": -74.96583
+  },
+  {
+   "code": "101001",
+   "region": 9,
+   "name": "Jesús",
+   "district": "Jesús",
+   "province": "Lauricocha",
+   "kind": "Ciudad",
+   "lat": -10.07833,
+   "lon": -76.63139
+  },
+  {
+   "code": "101101",
+   "region": 9,
+   "name": "Chavinillo",
+   "district": "Chavinillo",
+   "province": "Yarowilca",
+   "kind": "Pueblo",
+   "lat": -9.85889,
+   "lon": -76.60889
+  },
+  {
+   "code": "110201",
+   "region": 10,
+   "name": "Chincha Alta",
+   "district": "Chincha Alta",
+   "province": "Chincha",
+   "kind": "Ciudad",
+   "lat": -13.41833,
+   "lon": -76.1325
+  },
+  {
+   "code": "110301",
+   "region": 10,
+   "name": "Nasca",
+   "district": "Nasca",
+   "province": "Nasca",
+   "kind": "Ciudad",
+   "lat": -14.82694,
+   "lon": -74.93722
+  },
+  {
+   "code": "110401",
+   "region": 10,
+   "name": "Palpa",
+   "district": "Palpa",
+   "province": "Palpa",
+   "kind": "Ciudad",
+   "lat": -14.53389,
+   "lon": -75.185
+  },
+  {
+   "code": "110501",
+   "region": 10,
+   "name": "Pisco",
+   "district": "Pisco",
+   "province": "Pisco",
+   "kind": "Ciudad",
+   "lat": -13.71,
+   "lon": -76.20167
+  },
+  {
+   "code": "120201",
+   "region": 11,
+   "name": "Concepción",
+   "district": "Concepción",
+   "province": "Concepción",
+   "kind": "Ciudad",
+   "lat": -11.91889,
+   "lon": -75.3125
+  },
+  {
+   "code": "120301",
+   "region": 11,
+   "name": "La Merced",
+   "district": "Chanchamayo",
+   "province": "Chanchamayo",
+   "kind": "Ciudad",
+   "lat": -11.05667,
+   "lon": -75.3275
+  },
+  {
+   "code": "120401",
+   "region": 11,
+   "name": "Jauja",
+   "district": "Jauja",
+   "province": "Jauja",
+   "kind": "Ciudad",
+   "lat": -11.77556,
+   "lon": -75.50056
+  },
+  {
+   "code": "120501",
+   "region": 11,
+   "name": "Junín",
+   "district": "Junín",
+   "province": "Junín",
+   "kind": "Ciudad",
+   "lat": -11.16139,
+   "lon": -75.99833
+  },
+  {
+   "code": "120601",
+   "region": 11,
+   "name": "Satipo",
+   "district": "Satipo",
+   "province": "Satipo",
+   "kind": "Ciudad",
+   "lat": -11.25389,
+   "lon": -74.63611
+  },
+  {
+   "code": "120701",
+   "region": 11,
+   "name": "Tarma",
+   "district": "Tarma",
+   "province": "Tarma",
+   "kind": "Ciudad",
+   "lat": -11.42,
+   "lon": -75.68806
+  },
+  {
+   "code": "120801",
+   "region": 11,
+   "name": "La Oroya",
+   "district": "La Oroya",
+   "province": "Yauli",
+   "kind": "Ciudad",
+   "lat": -11.52194,
+   "lon": -75.90778
+  },
+  {
+   "code": "120901",
+   "region": 11,
+   "name": "Chupaca",
+   "district": "Chupaca",
+   "province": "Chupaca",
+   "kind": "Ciudad",
+   "lat": -12.05778,
+   "lon": -75.28944
+  },
+  {
+   "code": "130201",
+   "region": 12,
+   "name": "Ascope",
+   "district": "Ascope",
+   "province": "Ascope",
+   "kind": "Ciudad",
+   "lat": -7.71361,
+   "lon": -79.10722
+  },
+  {
+   "code": "130301",
+   "region": 12,
+   "name": "Bolívar",
+   "district": "Bolívar",
+   "province": "Bolívar",
+   "kind": "Villa",
+   "lat": -7.15389,
+   "lon": -77.70222
+  },
+  {
+   "code": "130401",
+   "region": 12,
+   "name": "Chepén",
+   "district": "Chepén",
+   "province": "Chepén",
+   "kind": "Ciudad",
+   "lat": -7.2275,
+   "lon": -79.42944
+  },
+  {
+   "code": "130501",
+   "region": 12,
+   "name": "Julcán",
+   "district": "Julcán",
+   "province": "Julcán",
+   "kind": "Villa",
+   "lat": -8.04278,
+   "lon": -78.48639
+  },
+  {
+   "code": "130601",
+   "region": 12,
+   "name": "Otuzco",
+   "district": "Otuzco",
+   "province": "Otuzco",
+   "kind": "Ciudad",
+   "lat": -7.90222,
+   "lon": -78.56556
+  },
+  {
+   "code": "130701",
+   "region": 12,
+   "name": "San Pedro de Lloc",
+   "district": "San Pedro de Lloc",
+   "province": "Pacasmayo",
+   "kind": "Ciudad",
+   "lat": -7.41833,
+   "lon": -79.51472
+  },
+  {
+   "code": "130801",
+   "region": 12,
+   "name": "Tayabamba",
+   "district": "Tayabamba",
+   "province": "Pataz",
+   "kind": "Ciudad",
+   "lat": -8.275,
+   "lon": -77.29611
+  },
+  {
+   "code": "130901",
+   "region": 12,
+   "name": "Huamachuco",
+   "district": "Huamachuco",
+   "province": "Sánchez Carrión",
+   "kind": "Ciudad",
+   "lat": -7.81111,
+   "lon": -78.04667
+  },
+  {
+   "code": "131001",
+   "region": 12,
+   "name": "Santiago de Chuco",
+   "district": "Santiago de Chuco",
+   "province": "Santiago de Chuco",
+   "kind": "Ciudad",
+   "lat": -8.14528,
+   "lon": -78.17361
+  },
+  {
+   "code": "131101",
+   "region": 12,
+   "name": "Cascas",
+   "district": "Cascas",
+   "province": "Gran Chimú",
+   "kind": "Ciudad",
+   "lat": -7.47944,
+   "lon": -78.81972
+  },
+  {
+   "code": "131201",
+   "region": 12,
+   "name": "Virú",
+   "district": "Virú",
+   "province": "Virú",
+   "kind": "Ciudad",
+   "lat": -8.41444,
+   "lon": -78.75278
+  },
+  {
+   "code": "140201",
+   "region": 13,
+   "name": "Ferreñafe",
+   "district": "Ferreñafe",
+   "province": "Ferreñafe",
+   "kind": "Ciudad",
+   "lat": -6.63889,
+   "lon": -79.78833
+  },
+  {
+   "code": "140301",
+   "region": 13,
+   "name": "Lambayeque",
+   "district": "Lambayeque",
+   "province": "Lambayeque",
+   "kind": "Ciudad",
+   "lat": -6.70694,
+   "lon": -79.89528
+  },
+  {
+   "code": "150201",
+   "region": 14,
+   "name": "Barranca",
+   "district": "Barranca",
+   "province": "Barranca",
+   "kind": "Ciudad",
+   "lat": -10.75333,
+   "lon": -77.765
+  },
+  {
+   "code": "150301",
+   "region": 14,
+   "name": "Cajatambo",
+   "district": "Cajatambo",
+   "province": "Cajatambo",
+   "kind": "Ciudad",
+   "lat": -10.47306,
+   "lon": -76.99306
+  },
+  {
+   "code": "150401",
+   "region": 14,
+   "name": "Canta",
+   "district": "Canta",
+   "province": "Canta",
+   "kind": "Villa",
+   "lat": -11.46722,
+   "lon": -76.62444
+  },
+  {
+   "code": "150501",
+   "region": 14,
+   "name": "San Vicente de Cañete",
+   "district": "San Vicente de Cañete",
+   "province": "Cañete",
+   "kind": "Ciudad",
+   "lat": -13.07778,
+   "lon": -76.38778
+  },
+  {
+   "code": "150601",
+   "region": 14,
+   "name": "Huaral",
+   "district": "Huaral",
+   "province": "Huaral",
+   "kind": "Ciudad",
+   "lat": -11.49528,
+   "lon": -77.20694
+  },
+  {
+   "code": "150701",
+   "region": 14,
+   "name": "Matucana",
+   "district": "Matucana",
+   "province": "Huarochirí",
+   "kind": "Ciudad",
+   "lat": -11.845,
+   "lon": -76.38611
+  },
+  {
+   "code": "150801",
+   "region": 14,
+   "name": "Huacho",
+   "district": "Huacho",
+   "province": "Huaura",
+   "kind": "Ciudad",
+   "lat": -11.10806,
+   "lon": -77.61028
+  },
+  {
+   "code": "150901",
+   "region": 14,
+   "name": "Oyón",
+   "district": "Oyón",
+   "province": "Oyón",
+   "kind": "Villa",
+   "lat": -10.66806,
+   "lon": -76.77333
+  },
+  {
+   "code": "151001",
+   "region": 14,
+   "name": "Yauyos",
+   "district": "Yauyos",
+   "province": "Yauyos",
+   "kind": "Ciudad",
+   "lat": -12.45972,
+   "lon": -75.91833
+  },
+  {
+   "code": "160201",
+   "region": 15,
+   "name": "Yurimaguas",
+   "district": "Yurimaguas",
+   "province": "Alto Amazonas",
+   "kind": "Ciudad",
+   "lat": -5.88417,
+   "lon": -76.12806
+  },
+  {
+   "code": "160301",
+   "region": 15,
+   "name": "Nauta",
+   "district": "Nauta",
+   "province": "Loreto",
+   "kind": "Ciudad",
+   "lat": -4.50139,
+   "lon": -73.56944
+  },
+  {
+   "code": "160401",
+   "region": 15,
+   "name": "Caballococha",
+   "district": "Ramón Castilla",
+   "province": "Mariscal Ramón Castilla",
+   "kind": "Ciudad",
+   "lat": -3.90611,
+   "lon": -70.51694
+  },
+  {
+   "code": "160501",
+   "region": 15,
+   "name": "Requena",
+   "district": "Requena",
+   "province": "Requena",
+   "kind": "Pueblo",
+   "lat": -5.06389,
+   "lon": -73.85667
+  },
+  {
+   "code": "160601",
+   "region": 15,
+   "name": "Contamana",
+   "district": "Contamana",
+   "province": "Ucayali",
+   "kind": "Ciudad",
+   "lat": -7.35056,
+   "lon": -75.00972
+  },
+  {
+   "code": "160701",
+   "region": 15,
+   "name": "San Lorenzo",
+   "district": "Barranca",
+   "province": "Datem del Marañón",
+   "kind": "Ciudad",
+   "lat": -4.83111,
+   "lon": -76.555
+  },
+  {
+   "code": "160801",
+   "region": 15,
+   "name": "San Antonio del Estrecho",
+   "district": "Putumayo",
+   "province": "Putumayo",
+   "kind": "Villa",
+   "lat": -2.44694,
+   "lon": -72.66806
+  },
+  {
+   "code": "170201",
+   "region": 16,
+   "name": "Salvación",
+   "district": "Manu",
+   "province": "Manu",
+   "kind": "Villa",
+   "lat": -12.83722,
+   "lon": -71.36528
+  },
+  {
+   "code": "170301",
+   "region": 16,
+   "name": "Iñapari",
+   "district": "Iñapari",
+   "province": "Tahuamanu",
+   "kind": "Ciudad",
+   "lat": -10.945,
+   "lon": -69.57667
+  },
+  {
+   "code": "180201",
+   "region": 17,
+   "name": "Omate",
+   "district": "Omate",
+   "province": "General Sánchez Cerro",
+   "kind": "Villa",
+   "lat": -16.67361,
+   "lon": -70.97056
+  },
+  {
+   "code": "180301",
+   "region": 17,
+   "name": "Ilo",
+   "district": "Ilo",
+   "province": "Ilo",
+   "kind": "Ciudad",
+   "lat": -17.625,
+   "lon": -71.34333
+  },
+  {
+   "code": "190201",
+   "region": 18,
+   "name": "Yanahuanca",
+   "district": "Yanahuanca",
+   "province": "Daniel Alcides Carrión",
+   "kind": "Ciudad",
+   "lat": -10.49139,
+   "lon": -76.51639
+  },
+  {
+   "code": "190301",
+   "region": 18,
+   "name": "Oxapampa",
+   "district": "Oxapampa",
+   "province": "Oxapampa",
+   "kind": "Ciudad",
+   "lat": -10.575,
+   "lon": -75.40472
+  },
+  {
+   "code": "200201",
+   "region": 19,
+   "name": "Ayabaca",
+   "district": "Ayabaca",
+   "province": "Ayabaca",
+   "kind": "Ciudad",
+   "lat": -4.64056,
+   "lon": -79.71528
+  },
+  {
+   "code": "200301",
+   "region": 19,
+   "name": "Huancabamba",
+   "district": "Huancabamba",
+   "province": "Huancabamba",
+   "kind": "Ciudad",
+   "lat": -5.23861,
+   "lon": -79.45028
+  },
+  {
+   "code": "200401",
+   "region": 19,
+   "name": "Chulucanas",
+   "district": "Chulucanas",
+   "province": "Morropón",
+   "kind": "Ciudad",
+   "lat": -5.09722,
+   "lon": -80.16028
+  },
+  {
+   "code": "200501",
+   "region": 19,
+   "name": "Paita",
+   "district": "Paita",
+   "province": "Paita",
+   "kind": "Ciudad",
+   "lat": -5.09306,
+   "lon": -81.09944
+  },
+  {
+   "code": "200601",
+   "region": 19,
+   "name": "Sullana",
+   "district": "Sullana",
+   "province": "Sullana",
+   "kind": "Ciudad",
+   "lat": -4.89056,
+   "lon": -80.68778
+  },
+  {
+   "code": "200701",
+   "region": 19,
+   "name": "Talara",
+   "district": "Pariñas",
+   "province": "Talara",
+   "kind": "Pueblo",
+   "lat": -4.57944,
+   "lon": -81.26944
+  },
+  {
+   "code": "200801",
+   "region": 19,
+   "name": "Sechura",
+   "district": "Sechura",
+   "province": "Sechura",
+   "kind": "Ciudad",
+   "lat": -5.55722,
+   "lon": -80.82222
+  },
+  {
+   "code": "210201",
+   "region": 20,
+   "name": "Azángaro",
+   "district": "Azángaro",
+   "province": "Azángaro",
+   "kind": "Ciudad",
+   "lat": -14.90806,
+   "lon": -70.19556
+  },
+  {
+   "code": "210301",
+   "region": 20,
+   "name": "Macusani",
+   "district": "Macusani",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -14.06861,
+   "lon": -70.43111
+  },
+  {
+   "code": "210401",
+   "region": 20,
+   "name": "Juli",
+   "district": "Juli",
+   "province": "Chucuito",
+   "kind": "Ciudad",
+   "lat": -16.21278,
+   "lon": -69.45944
+  },
+  {
+   "code": "210501",
+   "region": 20,
+   "name": "Ilave",
+   "district": "Ilave",
+   "province": "El Collao",
+   "kind": "Ciudad",
+   "lat": -16.08694,
+   "lon": -69.63806
+  },
+  {
+   "code": "210601",
+   "region": 20,
+   "name": "Huancané",
+   "district": "Huancané",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.20083,
+   "lon": -69.76778
+  },
+  {
+   "code": "210701",
+   "region": 20,
+   "name": "Lampa",
+   "district": "Lampa",
+   "province": "Lampa",
+   "kind": "Ciudad",
+   "lat": -15.36472,
+   "lon": -70.36778
+  },
+  {
+   "code": "210801",
+   "region": 20,
+   "name": "Ayaviri",
+   "district": "Ayaviri",
+   "province": "Melgar",
+   "kind": "Ciudad",
+   "lat": -14.88167,
+   "lon": -70.58944
+  },
+  {
+   "code": "210901",
+   "region": 20,
+   "name": "Moho",
+   "district": "Moho",
+   "province": "Moho",
+   "kind": "Villa",
+   "lat": -15.36028,
+   "lon": -69.49972
+  },
+  {
+   "code": "211001",
+   "region": 20,
+   "name": "Putina",
+   "district": "Putina",
+   "province": "San Antonio de Putina",
+   "kind": "Ciudad",
+   "lat": -14.91417,
+   "lon": -69.86889
+  },
+  {
+   "code": "211101",
+   "region": 20,
+   "name": "Juliaca",
+   "district": "Juliaca",
+   "province": "San Román",
+   "kind": "Ciudad",
+   "lat": -15.48389,
+   "lon": -70.13333
+  },
+  {
+   "code": "211201",
+   "region": 20,
+   "name": "Sandia",
+   "district": "Sandia",
+   "province": "Sandia",
+   "kind": "Ciudad",
+   "lat": -14.32222,
+   "lon": -69.46639
+  },
+  {
+   "code": "211301",
+   "region": 20,
+   "name": "Yunguyo",
+   "district": "Yunguyo",
+   "province": "Yunguyo",
+   "kind": "Ciudad",
+   "lat": -16.22667,
+   "lon": -69.09556
+  },
+  {
+   "code": "220201",
+   "region": 21,
+   "name": "Bellavista",
+   "district": "Bellavista",
+   "province": "Bellavista",
+   "kind": "Villa",
+   "lat": -7.05222,
+   "lon": -76.58972
+  },
+  {
+   "code": "220301",
+   "region": 21,
+   "name": "San José de Sisa",
+   "district": "San José de Sisa",
+   "province": "El Dorado",
+   "kind": "Villa",
+   "lat": -6.61389,
+   "lon": -76.69528
+  },
+  {
+   "code": "220401",
+   "region": 21,
+   "name": "Saposoa",
+   "district": "Saposoa",
+   "province": "Huallaga",
+   "kind": "Ciudad",
+   "lat": -6.93667,
+   "lon": -76.77222
+  },
+  {
+   "code": "220501",
+   "region": 21,
+   "name": "Lamas",
+   "district": "Lamas",
+   "province": "Lamas",
+   "kind": "Ciudad",
+   "lat": -6.42389,
+   "lon": -76.52333
+  },
+  {
+   "code": "220601",
+   "region": 21,
+   "name": "Juanjuí",
+   "district": "Juanjuí",
+   "province": "Mariscal Cáceres",
+   "kind": "Ciudad",
+   "lat": -7.17667,
+   "lon": -76.72389
+  },
+  {
+   "code": "220701",
+   "region": 21,
+   "name": "Picota",
+   "district": "Picota",
+   "province": "Picota",
+   "kind": "Villa",
+   "lat": -6.92,
+   "lon": -76.33028
+  },
+  {
+   "code": "220801",
+   "region": 21,
+   "name": "Rioja",
+   "district": "Rioja",
+   "province": "Rioja",
+   "kind": "Ciudad",
+   "lat": -6.0625,
+   "lon": -77.16833
+  },
+  {
+   "code": "220901",
+   "region": 21,
+   "name": "Tarapoto",
+   "district": "Tarapoto",
+   "province": "San Martín",
+   "kind": "Ciudad",
+   "lat": -6.48944,
+   "lon": -76.36028
+  },
+  {
+   "code": "221001",
+   "region": 21,
+   "name": "Tocache",
+   "district": "Tocache",
+   "province": "Tocache",
+   "kind": "Villa",
+   "lat": -8.18833,
+   "lon": -76.50944
+  },
+  {
+   "code": "230201",
+   "region": 22,
+   "name": "Candarave",
+   "district": "Candarave",
+   "province": "Candarave",
+   "kind": "Pueblo",
+   "lat": -17.26806,
+   "lon": -70.25028
+  },
+  {
+   "code": "230301",
+   "region": 22,
+   "name": "Locumba",
+   "district": "Locumba",
+   "province": "Jorge Basadre",
+   "kind": "Pueblo",
+   "lat": -17.61389,
+   "lon": -70.76278
+  },
+  {
+   "code": "230401",
+   "region": 22,
+   "name": "Tarata",
+   "district": "Tarata",
+   "province": "Tarata",
+   "kind": "Pueblo",
+   "lat": -17.475,
+   "lon": -70.03194
+  },
+  {
+   "code": "240201",
+   "region": 23,
+   "name": "Zorritos",
+   "district": "Zorritos",
+   "province": "Contralmirante Villar",
+   "kind": "Ciudad",
+   "lat": -3.6775,
+   "lon": -80.66806
+  },
+  {
+   "code": "240301",
+   "region": 23,
+   "name": "Zarumilla",
+   "district": "Zarumilla",
+   "province": "Zarumilla",
+   "kind": "Pueblo",
+   "lat": -3.50111,
+   "lon": -80.27556
+  },
+  {
+   "code": "250201",
+   "region": 24,
+   "name": "Atalaya",
+   "district": "Raimondi",
+   "province": "Atalaya",
+   "kind": "Ciudad",
+   "lat": -10.72972,
+   "lon": -73.75528
+  },
+  {
+   "code": "250301",
+   "region": 24,
+   "name": "Aguaytia",
+   "district": "Padre Abad",
+   "province": "Padre Abad",
+   "kind": "Ciudad",
+   "lat": -9.03361,
+   "lon": -75.5075
+  },
+  {
+   "code": "250401",
+   "region": 24,
+   "name": "Esperanza",
+   "district": "Purús",
+   "province": "Purús",
+   "kind": "Pueblo",
+   "lat": -9.77222,
+   "lon": -70.70972
+  },
+  {
+   "code": "210102",
+   "region": 20,
+   "name": "Acora",
+   "district": "Acora",
+   "province": "Puno",
+   "kind": "Villa",
+   "lat": -15.97361,
+   "lon": -69.79778
+  },
+  {
+   "code": "210103",
+   "region": 20,
+   "name": "Amantani",
+   "district": "Amantani",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.65722,
+   "lon": -69.71833
+  },
+  {
+   "code": "210104",
+   "region": 20,
+   "name": "Atuncolla",
+   "district": "Atuncolla",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.68833,
+   "lon": -70.14389
+  },
+  {
+   "code": "210105",
+   "region": 20,
+   "name": "Capachica",
+   "district": "Capachica",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.64167,
+   "lon": -69.83083
+  },
+  {
+   "code": "210106",
+   "region": 20,
+   "name": "Chucuito",
+   "district": "Chucuito",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.89472,
+   "lon": -69.88944
+  },
+  {
+   "code": "210107",
+   "region": 20,
+   "name": "Coata",
+   "district": "Coata",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.57139,
+   "lon": -69.95056
+  },
+  {
+   "code": "210108",
+   "region": 20,
+   "name": "Huata",
+   "district": "Huata",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.615,
+   "lon": -69.97139
+  },
+  {
+   "code": "210109",
+   "region": 20,
+   "name": "Mañazo",
+   "district": "Mañazo",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.80111,
+   "lon": -70.34333
+  },
+  {
+   "code": "210110",
+   "region": 20,
+   "name": "Paucarcolla",
+   "district": "Paucarcolla",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.74556,
+   "lon": -70.05611
+  },
+  {
+   "code": "210111",
+   "region": 20,
+   "name": "Laraqueri",
+   "district": "Pichacani",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -16.15,
+   "lon": -70.06333
+  },
+  {
+   "code": "210112",
+   "region": 20,
+   "name": "Platería",
+   "district": "Platería",
+   "province": "Puno",
+   "kind": "Villa",
+   "lat": -15.94833,
+   "lon": -69.83333
+  },
+  {
+   "code": "210113",
+   "region": 20,
+   "name": "San Antonio de Esquilache",
+   "district": "San Antonio",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -16.14056,
+   "lon": -70.34389
+  },
+  {
+   "code": "210114",
+   "region": 20,
+   "name": "Tiquillaca",
+   "district": "Tiquillaca",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.79694,
+   "lon": -70.18667
+  },
+  {
+   "code": "210115",
+   "region": 20,
+   "name": "Vilque",
+   "district": "Vilque",
+   "province": "Puno",
+   "kind": "Pueblo",
+   "lat": -15.76667,
+   "lon": -70.25889
+  },
+  {
+   "code": "210202",
+   "region": 20,
+   "name": "Achaya",
+   "district": "Achaya",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.28472,
+   "lon": -70.16111
+  },
+  {
+   "code": "210203",
+   "region": 20,
+   "name": "Arapa",
+   "district": "Arapa",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.13889,
+   "lon": -70.11
+  },
+  {
+   "code": "210204",
+   "region": 20,
+   "name": "Asillo",
+   "district": "Asillo",
+   "province": "Azángaro",
+   "kind": "Villa",
+   "lat": -14.78639,
+   "lon": -70.35361
+  },
+  {
+   "code": "210205",
+   "region": 20,
+   "name": "Caminaca",
+   "district": "Caminaca",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.32472,
+   "lon": -70.07278
+  },
+  {
+   "code": "210206",
+   "region": 20,
+   "name": "Chupa",
+   "district": "Chupa",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.10583,
+   "lon": -69.98722
+  },
+  {
+   "code": "210207",
+   "region": 20,
+   "name": "Estación de Pucara",
+   "district": "José Domingo Choquehuanca",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.03389,
+   "lon": -70.33806
+  },
+  {
+   "code": "210208",
+   "region": 20,
+   "name": "Muñani",
+   "district": "Muñani",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -14.77083,
+   "lon": -69.95556
+  },
+  {
+   "code": "210209",
+   "region": 20,
+   "name": "Potoni",
+   "district": "Potoni",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -14.39,
+   "lon": -70.105
+  },
+  {
+   "code": "210210",
+   "region": 20,
+   "name": "Saman",
+   "district": "Saman",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.29194,
+   "lon": -70.01722
+  },
+  {
+   "code": "210211",
+   "region": 20,
+   "name": "San Antón",
+   "district": "San Antón",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -14.58389,
+   "lon": -70.31722
+  },
+  {
+   "code": "210212",
+   "region": 20,
+   "name": "San José",
+   "district": "San José",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -14.68028,
+   "lon": -70.16
+  },
+  {
+   "code": "210213",
+   "region": 20,
+   "name": "San Juan de Salinas",
+   "district": "San Juan de Salinas",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -14.99139,
+   "lon": -70.10611
+  },
+  {
+   "code": "210214",
+   "region": 20,
+   "name": "Santiago de Pupuja",
+   "district": "Santiago de Pupuja",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -15.05278,
+   "lon": -70.27806
+  },
+  {
+   "code": "210215",
+   "region": 20,
+   "name": "Tirapata",
+   "district": "Tirapata",
+   "province": "Azángaro",
+   "kind": "Pueblo",
+   "lat": -14.955,
+   "lon": -70.40278
+  },
+  {
+   "code": "210302",
+   "region": 20,
+   "name": "Ajoyani",
+   "district": "Ajoyani",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -14.22944,
+   "lon": -70.22361
+  },
+  {
+   "code": "210303",
+   "region": 20,
+   "name": "Ayapata",
+   "district": "Ayapata",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -13.77667,
+   "lon": -70.32278
+  },
+  {
+   "code": "210304",
+   "region": 20,
+   "name": "Coasa",
+   "district": "Coasa",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -13.98917,
+   "lon": -70.01583
+  },
+  {
+   "code": "210305",
+   "region": 20,
+   "name": "Corani",
+   "district": "Corani",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -13.86861,
+   "lon": -70.60444
+  },
+  {
+   "code": "210306",
+   "region": 20,
+   "name": "Crucero",
+   "district": "Crucero",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -14.36167,
+   "lon": -70.02361
+  },
+  {
+   "code": "210307",
+   "region": 20,
+   "name": "Ituata",
+   "district": "Ituata",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -13.87639,
+   "lon": -70.21389
+  },
+  {
+   "code": "210308",
+   "region": 20,
+   "name": "Ollachea",
+   "district": "Ollachea",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -13.79389,
+   "lon": -70.4725
+  },
+  {
+   "code": "210309",
+   "region": 20,
+   "name": "Lanlacuni Bajo",
+   "district": "San Gabán",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -13.43833,
+   "lon": -70.40278
+  },
+  {
+   "code": "210310",
+   "region": 20,
+   "name": "Usicayos",
+   "district": "Usicayos",
+   "province": "Carabaya",
+   "kind": "Pueblo",
+   "lat": -14.12528,
+   "lon": -69.9675
+  },
+  {
+   "code": "210402",
+   "region": 20,
+   "name": "Desaguadero",
+   "district": "Desaguadero",
+   "province": "Chucuito",
+   "kind": "Pueblo",
+   "lat": -16.56444,
+   "lon": -69.03944
+  },
+  {
+   "code": "210403",
+   "region": 20,
+   "name": "Huacullani",
+   "district": "Huacullani",
+   "province": "Chucuito",
+   "kind": "Pueblo",
+   "lat": -16.63056,
+   "lon": -69.32194
+  },
+  {
+   "code": "210404",
+   "region": 20,
+   "name": "Kelluyo",
+   "district": "Kelluyo",
+   "province": "Chucuito",
+   "kind": "Pueblo",
+   "lat": -16.72694,
+   "lon": -69.25028
+  },
+  {
+   "code": "210405",
+   "region": 20,
+   "name": "Pisacoma",
+   "district": "Pisacoma",
+   "province": "Chucuito",
+   "kind": "Pueblo",
+   "lat": -16.90861,
+   "lon": -69.37139
+  },
+  {
+   "code": "210406",
+   "region": 20,
+   "name": "Pomata",
+   "district": "Pomata",
+   "province": "Chucuito",
+   "kind": "Pueblo",
+   "lat": -16.27361,
+   "lon": -69.29278
+  },
+  {
+   "code": "210407",
+   "region": 20,
+   "name": "Zepita",
+   "district": "Zepita",
+   "province": "Chucuito",
+   "kind": "Pueblo",
+   "lat": -16.49694,
+   "lon": -69.10333
+  },
+  {
+   "code": "210502",
+   "region": 20,
+   "name": "Capazo",
+   "district": "Capazo",
+   "province": "El Collao",
+   "kind": "Pueblo",
+   "lat": -17.18389,
+   "lon": -69.74444
+  },
+  {
+   "code": "210503",
+   "region": 20,
+   "name": "Pilcuyo",
+   "district": "Pilcuyo",
+   "province": "El Collao",
+   "kind": "Pueblo",
+   "lat": -16.11083,
+   "lon": -69.55417
+  },
+  {
+   "code": "210504",
+   "region": 20,
+   "name": "Mazo Cruz",
+   "district": "Santa Rosa",
+   "province": "El Collao",
+   "kind": "Pueblo",
+   "lat": -16.74222,
+   "lon": -69.71667
+  },
+  {
+   "code": "210505",
+   "region": 20,
+   "name": "Conduriri",
+   "district": "Conduriri",
+   "province": "El Collao",
+   "kind": "Pueblo",
+   "lat": -16.62194,
+   "lon": -69.70861
+  },
+  {
+   "code": "210602",
+   "region": 20,
+   "name": "Cojata",
+   "district": "Cojata",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.01528,
+   "lon": -69.36556
+  },
+  {
+   "code": "210603",
+   "region": 20,
+   "name": "Huatasani",
+   "district": "Huatasani",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.05944,
+   "lon": -69.80194
+  },
+  {
+   "code": "210604",
+   "region": 20,
+   "name": "Inchupalla",
+   "district": "Inchupalla",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.00972,
+   "lon": -69.68278
+  },
+  {
+   "code": "210605",
+   "region": 20,
+   "name": "Pusi",
+   "district": "Pusi",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.44194,
+   "lon": -69.92972
+  },
+  {
+   "code": "210606",
+   "region": 20,
+   "name": "Rosaspata",
+   "district": "Rosaspata",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.23472,
+   "lon": -69.5275
+  },
+  {
+   "code": "210607",
+   "region": 20,
+   "name": "Taraco",
+   "district": "Taraco",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.29722,
+   "lon": -69.97833
+  },
+  {
+   "code": "210608",
+   "region": 20,
+   "name": "Vilque Chico",
+   "district": "Vilque Chico",
+   "province": "Huancané",
+   "kind": "Pueblo",
+   "lat": -15.21389,
+   "lon": -69.68917
+  },
+  {
+   "code": "210702",
+   "region": 20,
+   "name": "Cabanilla",
+   "district": "Cabanilla",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.62028,
+   "lon": -70.34556
+  },
+  {
+   "code": "210703",
+   "region": 20,
+   "name": "Calapuja",
+   "district": "Calapuja",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.31056,
+   "lon": -70.22167
+  },
+  {
+   "code": "210704",
+   "region": 20,
+   "name": "Nicasio",
+   "district": "Nicasio",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.23556,
+   "lon": -70.26111
+  },
+  {
+   "code": "210705",
+   "region": 20,
+   "name": "Ocuviri",
+   "district": "Ocuviri",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.11389,
+   "lon": -70.90917
+  },
+  {
+   "code": "210706",
+   "region": 20,
+   "name": "Palca",
+   "district": "Palca",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.23694,
+   "lon": -70.59806
+  },
+  {
+   "code": "210707",
+   "region": 20,
+   "name": "Paratia",
+   "district": "Paratia",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.45417,
+   "lon": -70.59972
+  },
+  {
+   "code": "210708",
+   "region": 20,
+   "name": "Pucará",
+   "district": "Pucará",
+   "province": "Lampa",
+   "kind": "Villa",
+   "lat": -15.04167,
+   "lon": -70.36778
+  },
+  {
+   "code": "210709",
+   "region": 20,
+   "name": "Santa Lucía",
+   "district": "Santa Lucía",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.69944,
+   "lon": -70.60639
+  },
+  {
+   "code": "210710",
+   "region": 20,
+   "name": "Vilavila",
+   "district": "Vilavila",
+   "province": "Lampa",
+   "kind": "Pueblo",
+   "lat": -15.18833,
+   "lon": -70.66
+  },
+  {
+   "code": "210802",
+   "region": 20,
+   "name": "Antauta",
+   "district": "Antauta",
+   "province": "Melgar",
+   "kind": "Pueblo",
+   "lat": -14.29972,
+   "lon": -70.29222
+  },
+  {
+   "code": "210803",
+   "region": 20,
+   "name": "Cupi",
+   "district": "Cupi",
+   "province": "Melgar",
+   "kind": "Pueblo",
+   "lat": -14.905,
+   "lon": -70.86667
+  },
+  {
+   "code": "210804",
+   "region": 20,
+   "name": "Llalli",
+   "district": "Llalli",
+   "province": "Melgar",
+   "kind": "Pueblo",
+   "lat": -14.94806,
+   "lon": -70.88056
+  },
+  {
+   "code": "210805",
+   "region": 20,
+   "name": "Macari",
+   "district": "Macari",
+   "province": "Melgar",
+   "kind": "Pueblo",
+   "lat": -14.77167,
+   "lon": -70.90333
+  },
+  {
+   "code": "210806",
+   "region": 20,
+   "name": "Nuñoa",
+   "district": "Nuñoa",
+   "province": "Melgar",
+   "kind": "Pueblo",
+   "lat": -14.47611,
+   "lon": -70.63639
+  },
+  {
+   "code": "210807",
+   "region": 20,
+   "name": "Orurillo",
+   "district": "Orurillo",
+   "province": "Melgar",
+   "kind": "Villa",
+   "lat": -14.72778,
+   "lon": -70.51222
+  },
+  {
+   "code": "210808",
+   "region": 20,
+   "name": "Santa Rosa",
+   "district": "Santa Rosa",
+   "province": "Melgar",
+   "kind": "Villa",
+   "lat": -14.6075,
+   "lon": -70.78778
+  },
+  {
+   "code": "210809",
+   "region": 20,
+   "name": "Umachiri",
+   "district": "Umachiri",
+   "province": "Melgar",
+   "kind": "Pueblo",
+   "lat": -14.85389,
+   "lon": -70.75389
+  },
+  {
+   "code": "210902",
+   "region": 20,
+   "name": "Conima",
+   "district": "Conima",
+   "province": "Moho",
+   "kind": "Pueblo",
+   "lat": -15.45778,
+   "lon": -69.43778
+  },
+  {
+   "code": "210903",
+   "region": 20,
+   "name": "Huayrapata",
+   "district": "Huayrapata",
+   "province": "Moho",
+   "kind": "Pueblo",
+   "lat": -15.32139,
+   "lon": -69.34111
+  },
+  {
+   "code": "210904",
+   "region": 20,
+   "name": "Tilali",
+   "district": "Tilali",
+   "province": "Moho",
+   "kind": "Pueblo",
+   "lat": -15.515,
+   "lon": -69.34806
+  },
+  {
+   "code": "211002",
+   "region": 20,
+   "name": "Ananea",
+   "district": "Ananea",
+   "province": "San Antonio de Putina",
+   "kind": "Pueblo",
+   "lat": -14.67861,
+   "lon": -69.535
+  },
+  {
+   "code": "211003",
+   "region": 20,
+   "name": "Ayrampuni",
+   "district": "Pedro Vilca Apaza",
+   "province": "San Antonio de Putina",
+   "kind": "Pueblo",
+   "lat": -15.06361,
+   "lon": -69.88167
+  },
+  {
+   "code": "211004",
+   "region": 20,
+   "name": "Quilcapuncu",
+   "district": "Quilcapuncu",
+   "province": "San Antonio de Putina",
+   "kind": "Pueblo",
+   "lat": -14.89361,
+   "lon": -69.73028
+  },
+  {
+   "code": "211005",
+   "region": 20,
+   "name": "Sina",
+   "district": "Sina",
+   "province": "San Antonio de Putina",
+   "kind": "Pueblo",
+   "lat": -14.49667,
+   "lon": -69.28028
+  },
+  {
+   "code": "211102",
+   "region": 20,
+   "name": "Cabana",
+   "district": "Cabana",
+   "province": "San Román",
+   "kind": "Pueblo",
+   "lat": -15.64917,
+   "lon": -70.32194
+  },
+  {
+   "code": "211103",
+   "region": 20,
+   "name": "Deustua",
+   "district": "Cabanillas",
+   "province": "San Román",
+   "kind": "Pueblo",
+   "lat": -15.64444,
+   "lon": -70.35389
+  },
+  {
+   "code": "211104",
+   "region": 20,
+   "name": "Caracoto",
+   "district": "Caracoto",
+   "province": "San Román",
+   "kind": "Pueblo",
+   "lat": -15.5675,
+   "lon": -70.1025
+  },
+  {
+   "code": "211105",
+   "region": 20,
+   "name": "San Miguel",
+   "district": "San Miguel",
+   "province": "San Román",
+   "kind": "Pueblo",
+   "lat": -15.46028,
+   "lon": -70.12694
+  },
+  {
+   "code": "211202",
+   "region": 20,
+   "name": "Cuyocuyo",
+   "district": "Cuyocuyo",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.47028,
+   "lon": -69.53722
+  },
+  {
+   "code": "211203",
+   "region": 20,
+   "name": "Limbani",
+   "district": "Limbani",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.14972,
+   "lon": -69.69056
+  },
+  {
+   "code": "211204",
+   "region": 20,
+   "name": "Patambuco",
+   "district": "Patambuco",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.36167,
+   "lon": -69.61944
+  },
+  {
+   "code": "211205",
+   "region": 20,
+   "name": "Phara",
+   "district": "Phara",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.15194,
+   "lon": -69.66528
+  },
+  {
+   "code": "211206",
+   "region": 20,
+   "name": "Quiaca",
+   "district": "Quiaca",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.42222,
+   "lon": -69.345
+  },
+  {
+   "code": "211207",
+   "region": 20,
+   "name": "San Juan del Oro",
+   "district": "San Juan del Oro",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.22083,
+   "lon": -69.15361
+  },
+  {
+   "code": "211208",
+   "region": 20,
+   "name": "Yanahuaya",
+   "district": "Yanahuaya",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.25861,
+   "lon": -69.16944
+  },
+  {
+   "code": "211209",
+   "region": 20,
+   "name": "Massiapo",
+   "district": "Alto Inambari",
+   "province": "Sandia",
+   "kind": "Pueblo",
+   "lat": -14.09,
+   "lon": -69.24333
+  },
+  {
+   "code": "211210",
+   "region": 20,
+   "name": "Putina Punco",
+   "district": "San Pedro de Putina Punco",
+   "province": "Sandia",
+   "kind": "Villa",
+   "lat": -14.1125,
+   "lon": -69.04778
+  },
+  {
+   "code": "211302",
+   "region": 20,
+   "name": "Anapia",
+   "district": "Anapia",
+   "province": "Yunguyo",
+   "kind": "Pueblo",
+   "lat": -16.31389,
+   "lon": -68.85278
+  },
+  {
+   "code": "211303",
+   "region": 20,
+   "name": "Copani",
+   "district": "Copani",
+   "province": "Yunguyo",
+   "kind": "Pueblo",
+   "lat": -16.4,
+   "lon": -69.04028
+  },
+  {
+   "code": "211304",
+   "region": 20,
+   "name": "San Juan de Cuturapi",
+   "district": "Cuturapi",
+   "province": "Yunguyo",
+   "kind": "Pueblo",
+   "lat": -16.27056,
+   "lon": -69.17694
+  },
+  {
+   "code": "211305",
+   "region": 20,
+   "name": "San Miguel de Ollaraya",
+   "district": "Ollaraya",
+   "province": "Yunguyo",
+   "kind": "Pueblo",
+   "lat": -16.21972,
+   "lon": -68.99111
+  },
+  {
+   "code": "211306",
+   "region": 20,
+   "name": "Tinicachi",
+   "district": "Tinicachi",
+   "province": "Yunguyo",
+   "kind": "Pueblo",
+   "lat": -16.19861,
+   "lon": -68.96167
+  },
+  {
+   "code": "211307",
+   "region": 20,
+   "name": "Marcaja",
+   "district": "Unicachi",
+   "province": "Yunguyo",
+   "kind": "Pueblo",
+   "lat": -16.22361,
+   "lon": -68.98111
+  }
+ ],
+ "sites": [
+  [
+   -6.23,
+   -77.87
+  ],
+  [
+   -9.53,
+   -77.53
+  ],
+  [
+   -13.64,
+   -72.88
+  ],
+  [
+   -16.4,
+   -71.54
+  ],
+  [
+   -13.16,
+   -74.22
+  ],
+  [
+   -7.16,
+   -78.51
+  ],
+  [
+   -12.06,
+   -77.13
+  ],
+  [
+   -13.53,
+   -71.97
+  ],
+  [
+   -12.79,
+   -74.97
+  ],
+  [
+   -9.93,
+   -76.24
+  ],
+  [
+   -14.07,
+   -75.73
+  ],
+  [
+   -12.07,
+   -75.21
+  ],
+  [
+   -8.11,
+   -79.03
+  ],
+  [
+   -6.77,
+   -79.84
+  ],
+  [
+   -12.05,
+   -77.04
+  ],
+  [
+   -3.75,
+   -73.25
+  ],
+  [
+   -12.59,
+   -69.19
+  ],
+  [
+   -17.19,
+   -70.94
+  ],
+  [
+   -10.68,
+   -76.26
+  ],
+  [
+   -5.19,
+   -80.63
+  ],
+  [
+   -15.84,
+   -70.02
+  ],
+  [
+   -6.03,
+   -76.97
+  ],
+  [
+   -18.01,
+   -70.25
+  ],
+  [
+   -3.57,
+   -80.45
+  ],
+  [
+   -8.38,
+   -74.55
+  ],
+  [
+   -5.63889,
+   -78.53111
+  ],
+  [
+   -5.90444,
+   -77.79778
+  ],
+  [
+   -4.59222,
+   -77.86444
+  ],
+  [
+   -6.13917,
+   -77.95222
+  ],
+  [
+   -6.39528,
+   -77.48222
+  ],
+  [
+   -5.75472,
+   -78.44278
+  ],
+  [
+   -9.78028,
+   -77.61056
+  ],
+  [
+   -9.10083,
+   -77.01694
+  ],
+  [
+   -9.16222,
+   -77.36583
+  ],
+  [
+   -10.15194,
+   -77.15639
+  ],
+  [
+   -9.28139,
+   -77.64667
+  ],
+  [
+   -9.09417,
+   -77.32889
+  ],
+  [
+   -9.47583,
+   -78.30639
+  ],
+  [
+   -8.57083,
+   -77.89889
+  ],
+  [
+   -9.34722,
+   -77.17083
+  ],
+  [
+   -10.06889,
+   -78.15167
+  ],
+  [
+   -9.04861,
+   -77.80472
+  ],
+  [
+   -8.865,
+   -77.35778
+  ],
+  [
+   -10.40333,
+   -77.39667
+  ],
+  [
+   -8.39306,
+   -78.00889
+  ],
+  [
+   -8.82111,
+   -77.46028
+  ],
+  [
+   -9.72167,
+   -77.45639
+  ],
+  [
+   -9.04167,
+   -78.60778
+  ],
+  [
+   -8.55444,
+   -77.63083
+  ],
+  [
+   -9.14,
+   -77.74472
+  ],
+  [
+   -13.65611,
+   -73.38972
+  ],
+  [
+   -14.36528,
+   -72.87722
+  ],
+  [
+   -14.29444,
+   -73.24472
+  ],
+  [
+   -13.94611,
+   -72.17472
+  ],
+  [
+   -13.51833,
+   -73.72278
+  ],
+  [
+   -14.105,
+   -72.70778
+  ],
+  [
+   -16.62472,
+   -72.71139
+  ],
+  [
+   -15.7725,
+   -73.36583
+  ],
+  [
+   -16.07611,
+   -72.49222
+  ],
+  [
+   -15.64028,
+   -71.60361
+  ],
+  [
+   -15.83944,
+   -72.65167
+  ],
+  [
+   -17.02917,
+   -72.01639
+  ],
+  [
+   -15.21278,
+   -72.88944
+  ],
+  [
+   -13.62917,
+   -74.14389
+  ],
+  [
+   -13.91972,
+   -74.33417
+  ],
+  [
+   -12.93944,
+   -74.24806
+  ],
+  [
+   -13.01278,
+   -73.98111
+  ],
+  [
+   -14.69417,
+   -74.12444
+  ],
+  [
+   -15.01694,
+   -73.78139
+  ],
+  [
+   -15.27861,
+   -73.34417
+  ],
+  [
+   -14.01167,
+   -73.83861
+  ],
+  [
+   -13.75222,
+   -74.06667
+  ],
+  [
+   -13.6525,
+   -73.95389
+  ],
+  [
+   -7.62306,
+   -78.04611
+  ],
+  [
+   -6.86694,
+   -78.14306
+  ],
+  [
+   -6.55972,
+   -78.64694
+  ],
+  [
+   -7.36667,
+   -78.80528
+  ],
+  [
+   -6.37722,
+   -78.81806
+  ],
+  [
+   -6.67972,
+   -78.51889
+  ],
+  [
+   -5.70889,
+   -78.80917
+  ],
+  [
+   -5.14611,
+   -79.00472
+  ],
+  [
+   -7.33583,
+   -78.17
+  ],
+  [
+   -7.0,
+   -78.85
+  ],
+  [
+   -7.11861,
+   -78.82333
+  ],
+  [
+   -6.62583,
+   -78.94417
+  ],
+  [
+   -13.91944,
+   -71.68361
+  ],
+  [
+   -13.45778,
+   -72.1475
+  ],
+  [
+   -13.32111,
+   -71.95556
+  ],
+  [
+   -14.21667,
+   -71.43222
+  ],
+  [
+   -14.23806,
+   -71.23083
+  ],
+  [
+   -14.45333,
+   -72.08222
+  ],
+  [
+   -14.79306,
+   -71.41333
+  ],
+  [
+   -12.86278,
+   -72.69333
+  ],
+  [
+   -13.76167,
+   -71.84778
+  ],
+  [
+   -13.31778,
+   -71.59667
+  ],
+  [
+   -13.68778,
+   -71.62528
+  ],
+  [
+   -13.30556,
+   -72.11611
+  ],
+  [
+   -12.84306,
+   -74.56917
+  ],
+  [
+   -12.98278,
+   -74.71833
+  ],
+  [
+   -13.28333,
+   -75.31833
+  ],
+  [
+   -12.73917,
+   -74.38722
+  ],
+  [
+   -13.60472,
+   -75.35306
+  ],
+  [
+   -12.39917,
+   -74.86833
+  ],
+  [
+   -10.12917,
+   -76.20444
+  ],
+  [
+   -9.83778,
+   -76.80361
+  ],
+  [
+   -9.03806,
+   -76.9525
+  ],
+  [
+   -9.54972,
+   -76.81861
+  ],
+  [
+   -9.29806,
+   -76.00056
+  ],
+  [
+   -8.60472,
+   -77.14917
+  ],
+  [
+   -9.8975,
+   -75.99417
+  ],
+  [
+   -9.37889,
+   -74.96583
+  ],
+  [
+   -10.07833,
+   -76.63139
+  ],
+  [
+   -9.85889,
+   -76.60889
+  ],
+  [
+   -13.41833,
+   -76.1325
+  ],
+  [
+   -14.82694,
+   -74.93722
+  ],
+  [
+   -14.53389,
+   -75.185
+  ],
+  [
+   -13.71,
+   -76.20167
+  ],
+  [
+   -11.91889,
+   -75.3125
+  ],
+  [
+   -11.05667,
+   -75.3275
+  ],
+  [
+   -11.77556,
+   -75.50056
+  ],
+  [
+   -11.16139,
+   -75.99833
+  ],
+  [
+   -11.25389,
+   -74.63611
+  ],
+  [
+   -11.42,
+   -75.68806
+  ],
+  [
+   -11.52194,
+   -75.90778
+  ],
+  [
+   -12.05778,
+   -75.28944
+  ],
+  [
+   -7.71361,
+   -79.10722
+  ],
+  [
+   -7.15389,
+   -77.70222
+  ],
+  [
+   -7.2275,
+   -79.42944
+  ],
+  [
+   -8.04278,
+   -78.48639
+  ],
+  [
+   -7.90222,
+   -78.56556
+  ],
+  [
+   -7.41833,
+   -79.51472
+  ],
+  [
+   -8.275,
+   -77.29611
+  ],
+  [
+   -7.81111,
+   -78.04667
+  ],
+  [
+   -8.14528,
+   -78.17361
+  ],
+  [
+   -7.47944,
+   -78.81972
+  ],
+  [
+   -8.41444,
+   -78.75278
+  ],
+  [
+   -6.63889,
+   -79.78833
+  ],
+  [
+   -6.70694,
+   -79.89528
+  ],
+  [
+   -10.75333,
+   -77.765
+  ],
+  [
+   -10.47306,
+   -76.99306
+  ],
+  [
+   -11.46722,
+   -76.62444
+  ],
+  [
+   -13.07778,
+   -76.38778
+  ],
+  [
+   -11.49528,
+   -77.20694
+  ],
+  [
+   -11.845,
+   -76.38611
+  ],
+  [
+   -11.10806,
+   -77.61028
+  ],
+  [
+   -10.66806,
+   -76.77333
+  ],
+  [
+   -12.45972,
+   -75.91833
+  ],
+  [
+   -5.88417,
+   -76.12806
+  ],
+  [
+   -4.50139,
+   -73.56944
+  ],
+  [
+   -3.90611,
+   -70.51694
+  ],
+  [
+   -5.06389,
+   -73.85667
+  ],
+  [
+   -7.35056,
+   -75.00972
+  ],
+  [
+   -4.83111,
+   -76.555
+  ],
+  [
+   -2.44694,
+   -72.66806
+  ],
+  [
+   -12.83722,
+   -71.36528
+  ],
+  [
+   -10.945,
+   -69.57667
+  ],
+  [
+   -16.67361,
+   -70.97056
+  ],
+  [
+   -17.625,
+   -71.34333
+  ],
+  [
+   -10.49139,
+   -76.51639
+  ],
+  [
+   -10.575,
+   -75.40472
+  ],
+  [
+   -4.64056,
+   -79.71528
+  ],
+  [
+   -5.23861,
+   -79.45028
+  ],
+  [
+   -5.09722,
+   -80.16028
+  ],
+  [
+   -5.09306,
+   -81.09944
+  ],
+  [
+   -4.89056,
+   -80.68778
+  ],
+  [
+   -4.57944,
+   -81.26944
+  ],
+  [
+   -5.55722,
+   -80.82222
+  ],
+  [
+   -14.90806,
+   -70.19556
+  ],
+  [
+   -14.06861,
+   -70.43111
+  ],
+  [
+   -16.21278,
+   -69.45944
+  ],
+  [
+   -16.08694,
+   -69.63806
+  ],
+  [
+   -15.20083,
+   -69.76778
+  ],
+  [
+   -15.36472,
+   -70.36778
+  ],
+  [
+   -14.88167,
+   -70.58944
+  ],
+  [
+   -15.36028,
+   -69.49972
+  ],
+  [
+   -14.91417,
+   -69.86889
+  ],
+  [
+   -15.48389,
+   -70.13333
+  ],
+  [
+   -14.32222,
+   -69.46639
+  ],
+  [
+   -16.22667,
+   -69.09556
+  ],
+  [
+   -7.05222,
+   -76.58972
+  ],
+  [
+   -6.61389,
+   -76.69528
+  ],
+  [
+   -6.93667,
+   -76.77222
+  ],
+  [
+   -6.42389,
+   -76.52333
+  ],
+  [
+   -7.17667,
+   -76.72389
+  ],
+  [
+   -6.92,
+   -76.33028
+  ],
+  [
+   -6.0625,
+   -77.16833
+  ],
+  [
+   -6.48944,
+   -76.36028
+  ],
+  [
+   -8.18833,
+   -76.50944
+  ],
+  [
+   -17.26806,
+   -70.25028
+  ],
+  [
+   -17.61389,
+   -70.76278
+  ],
+  [
+   -17.475,
+   -70.03194
+  ],
+  [
+   -3.6775,
+   -80.66806
+  ],
+  [
+   -3.50111,
+   -80.27556
+  ],
+  [
+   -10.72972,
+   -73.75528
+  ],
+  [
+   -9.03361,
+   -75.5075
+  ],
+  [
+   -9.77222,
+   -70.70972
+  ],
+  [
+   -15.97361,
+   -69.79778
+  ],
+  [
+   -15.65722,
+   -69.71833
+  ],
+  [
+   -15.68833,
+   -70.14389
+  ],
+  [
+   -15.64167,
+   -69.83083
+  ],
+  [
+   -15.89472,
+   -69.88944
+  ],
+  [
+   -15.57139,
+   -69.95056
+  ],
+  [
+   -15.615,
+   -69.97139
+  ],
+  [
+   -15.80111,
+   -70.34333
+  ],
+  [
+   -15.74556,
+   -70.05611
+  ],
+  [
+   -16.15,
+   -70.06333
+  ],
+  [
+   -15.94833,
+   -69.83333
+  ],
+  [
+   -16.14056,
+   -70.34389
+  ],
+  [
+   -15.79694,
+   -70.18667
+  ],
+  [
+   -15.76667,
+   -70.25889
+  ],
+  [
+   -15.28472,
+   -70.16111
+  ],
+  [
+   -15.13889,
+   -70.11
+  ],
+  [
+   -14.78639,
+   -70.35361
+  ],
+  [
+   -15.32472,
+   -70.07278
+  ],
+  [
+   -15.10583,
+   -69.98722
+  ],
+  [
+   -15.03389,
+   -70.33806
+  ],
+  [
+   -14.77083,
+   -69.95556
+  ],
+  [
+   -14.39,
+   -70.105
+  ],
+  [
+   -15.29194,
+   -70.01722
+  ],
+  [
+   -14.58389,
+   -70.31722
+  ],
+  [
+   -14.68028,
+   -70.16
+  ],
+  [
+   -14.99139,
+   -70.10611
+  ],
+  [
+   -15.05278,
+   -70.27806
+  ],
+  [
+   -14.955,
+   -70.40278
+  ],
+  [
+   -14.22944,
+   -70.22361
+  ],
+  [
+   -13.77667,
+   -70.32278
+  ],
+  [
+   -13.98917,
+   -70.01583
+  ],
+  [
+   -13.86861,
+   -70.60444
+  ],
+  [
+   -14.36167,
+   -70.02361
+  ],
+  [
+   -13.87639,
+   -70.21389
+  ],
+  [
+   -13.79389,
+   -70.4725
+  ],
+  [
+   -13.43833,
+   -70.40278
+  ],
+  [
+   -14.12528,
+   -69.9675
+  ],
+  [
+   -16.56444,
+   -69.03944
+  ],
+  [
+   -16.63056,
+   -69.32194
+  ],
+  [
+   -16.72694,
+   -69.25028
+  ],
+  [
+   -16.90861,
+   -69.37139
+  ],
+  [
+   -16.27361,
+   -69.29278
+  ],
+  [
+   -16.49694,
+   -69.10333
+  ],
+  [
+   -17.18389,
+   -69.74444
+  ],
+  [
+   -16.11083,
+   -69.55417
+  ],
+  [
+   -16.74222,
+   -69.71667
+  ],
+  [
+   -16.62194,
+   -69.70861
+  ],
+  [
+   -15.01528,
+   -69.36556
+  ],
+  [
+   -15.05944,
+   -69.80194
+  ],
+  [
+   -15.00972,
+   -69.68278
+  ],
+  [
+   -15.44194,
+   -69.92972
+  ],
+  [
+   -15.23472,
+   -69.5275
+  ],
+  [
+   -15.29722,
+   -69.97833
+  ],
+  [
+   -15.21389,
+   -69.68917
+  ],
+  [
+   -15.62028,
+   -70.34556
+  ],
+  [
+   -15.31056,
+   -70.22167
+  ],
+  [
+   -15.23556,
+   -70.26111
+  ],
+  [
+   -15.11389,
+   -70.90917
+  ],
+  [
+   -15.23694,
+   -70.59806
+  ],
+  [
+   -15.45417,
+   -70.59972
+  ],
+  [
+   -15.04167,
+   -70.36778
+  ],
+  [
+   -15.69944,
+   -70.60639
+  ],
+  [
+   -15.18833,
+   -70.66
+  ],
+  [
+   -14.29972,
+   -70.29222
+  ],
+  [
+   -14.905,
+   -70.86667
+  ],
+  [
+   -14.94806,
+   -70.88056
+  ],
+  [
+   -14.77167,
+   -70.90333
+  ],
+  [
+   -14.47611,
+   -70.63639
+  ],
+  [
+   -14.72778,
+   -70.51222
+  ],
+  [
+   -14.6075,
+   -70.78778
+  ],
+  [
+   -14.85389,
+   -70.75389
+  ],
+  [
+   -15.45778,
+   -69.43778
+  ],
+  [
+   -15.32139,
+   -69.34111
+  ],
+  [
+   -15.515,
+   -69.34806
+  ],
+  [
+   -14.67861,
+   -69.535
+  ],
+  [
+   -15.06361,
+   -69.88167
+  ],
+  [
+   -14.89361,
+   -69.73028
+  ],
+  [
+   -14.49667,
+   -69.28028
+  ],
+  [
+   -15.64917,
+   -70.32194
+  ],
+  [
+   -15.64444,
+   -70.35389
+  ],
+  [
+   -15.5675,
+   -70.1025
+  ],
+  [
+   -15.46028,
+   -70.12694
+  ],
+  [
+   -14.47028,
+   -69.53722
+  ],
+  [
+   -14.14972,
+   -69.69056
+  ],
+  [
+   -14.36167,
+   -69.61944
+  ],
+  [
+   -14.15194,
+   -69.66528
+  ],
+  [
+   -14.42222,
+   -69.345
+  ],
+  [
+   -14.22083,
+   -69.15361
+  ],
+  [
+   -14.25861,
+   -69.16944
+  ],
+  [
+   -14.09,
+   -69.24333
+  ],
+  [
+   -14.1125,
+   -69.04778
+  ],
+  [
+   -16.31389,
+   -68.85278
+  ],
+  [
+   -16.4,
+   -69.04028
+  ],
+  [
+   -16.27056,
+   -69.17694
+  ],
+  [
+   -16.21972,
+   -68.99111
+  ],
+  [
+   -16.19861,
+   -68.96167
+  ],
+  [
+   -16.22361,
+   -68.98111
+  ],
+  [
+   -0.4,
+   -75.2
+  ],
+  [
+   -1.2,
+   -75.2
+  ],
+  [
+   -1.2,
+   -74.4
+  ],
+  [
+   -2.0,
+   -75.2
+  ],
+  [
+   -2.0,
+   -74.4
+  ],
+  [
+   -2.0,
+   -73.6
+  ],
+  [
+   -2.8,
+   -76.8
+  ],
+  [
+   -2.8,
+   -76.0
+  ],
+  [
+   -2.8,
+   -75.2
+  ],
+  [
+   -2.8,
+   -74.4
+  ],
+  [
+   -2.8,
+   -73.6
+  ],
+  [
+   -2.8,
+   -72.8
+  ],
+  [
+   -2.8,
+   -72.0
+  ],
+  [
+   -2.8,
+   -71.2
+  ],
+  [
+   -2.8,
+   -70.4
+  ],
+  [
+   -3.6,
+   -78.4
+  ],
+  [
+   -3.6,
+   -77.6
+  ],
+  [
+   -3.6,
+   -76.8
+  ],
+  [
+   -3.6,
+   -76.0
+  ],
+  [
+   -3.6,
+   -75.2
+  ],
+  [
+   -3.6,
+   -74.4
+  ],
+  [
+   -3.6,
+   -73.6
+  ],
+  [
+   -3.6,
+   -72.8
+  ],
+  [
+   -3.6,
+   -72.0
+  ],
+  [
+   -3.6,
+   -71.2
+  ],
+  [
+   -4.4,
+   -80.8
+  ],
+  [
+   -4.4,
+   -80.0
+  ],
+  [
+   -4.4,
+   -78.4
+  ],
+  [
+   -4.4,
+   -77.6
+  ],
+  [
+   -4.4,
+   -76.8
+  ],
+  [
+   -4.4,
+   -76.0
+  ],
+  [
+   -4.4,
+   -75.2
+  ],
+  [
+   -4.4,
+   -74.4
+  ],
+  [
+   -4.4,
+   -72.8
+  ],
+  [
+   -4.4,
+   -72.0
+  ],
+  [
+   -5.2,
+   -78.4
+  ],
+  [
+   -5.2,
+   -77.6
+  ],
+  [
+   -5.2,
+   -76.8
+  ],
+  [
+   -5.2,
+   -76.0
+  ],
+  [
+   -5.2,
+   -75.2
+  ],
+  [
+   -5.2,
+   -74.4
+  ],
+  [
+   -6.0,
+   -80.8
+  ],
+  [
+   -6.0,
+   -80.0
+  ],
+  [
+   -6.0,
+   -79.2
+  ],
+  [
+   -6.0,
+   -75.2
+  ],
+  [
+   -6.0,
+   -74.4
+  ],
+  [
+   -6.0,
+   -73.6
+  ],
+  [
+   -6.8,
+   -77.6
+  ],
+  [
+   -6.8,
+   -76.0
+  ],
+  [
+   -6.8,
+   -75.2
+  ],
+  [
+   -6.8,
+   -74.4
+  ],
+  [
+   -7.6,
+   -78.4
+  ],
+  [
+   -7.6,
+   -77.6
+  ],
+  [
+   -7.6,
+   -76.8
+  ],
+  [
+   -7.6,
+   -76.0
+  ],
+  [
+   -7.6,
+   -74.4
+  ],
+  [
+   -8.4,
+   -78.4
+  ],
+  [
+   -8.4,
+   -76.8
+  ],
+  [
+   -8.4,
+   -76.0
+  ],
+  [
+   -8.4,
+   -75.2
+  ],
+  [
+   -8.4,
+   -73.6
+  ],
+  [
+   -9.2,
+   -74.4
+  ],
+  [
+   -9.2,
+   -73.6
+  ],
+  [
+   -10.0,
+   -75.2
+  ],
+  [
+   -10.0,
+   -74.4
+  ],
+  [
+   -10.0,
+   -73.6
+  ],
+  [
+   -10.0,
+   -72.8
+  ],
+  [
+   -10.0,
+   -72.0
+  ],
+  [
+   -10.0,
+   -71.2
+  ],
+  [
+   -10.8,
+   -74.4
+  ],
+  [
+   -10.8,
+   -72.8
+  ],
+  [
+   -10.8,
+   -72.0
+  ],
+  [
+   -10.8,
+   -71.2
+  ],
+  [
+   -11.6,
+   -75.2
+  ],
+  [
+   -11.6,
+   -74.4
+  ],
+  [
+   -11.6,
+   -73.6
+  ],
+  [
+   -11.6,
+   -72.8
+  ],
+  [
+   -11.6,
+   -72.0
+  ],
+  [
+   -11.6,
+   -71.2
+  ],
+  [
+   -11.6,
+   -70.4
+  ],
+  [
+   -11.6,
+   -69.6
+  ],
+  [
+   -12.4,
+   -75.2
+  ],
+  [
+   -12.4,
+   -74.4
+  ],
+  [
+   -12.4,
+   -73.6
+  ],
+  [
+   -12.4,
+   -72.8
+  ],
+  [
+   -12.4,
+   -72.0
+  ],
+  [
+   -12.4,
+   -71.2
+  ],
+  [
+   -12.4,
+   -70.4
+  ],
+  [
+   -12.4,
+   -69.6
+  ],
+  [
+   -12.4,
+   -68.8
+  ],
+  [
+   -13.2,
+   -73.6
+  ],
+  [
+   -13.2,
+   -72.8
+  ],
+  [
+   -13.2,
+   -71.2
+  ],
+  [
+   -13.2,
+   -69.6
+  ],
+  [
+   -14.0,
+   -75.2
+  ],
+  [
+   -14.8,
+   -72.8
+  ],
+  [
+   -14.8,
+   -72.0
+  ],
+  [
+   -15.6,
+   -74.4
+  ],
+  [
+   -15.6,
+   -72.0
+  ],
+  [
+   -15.6,
+   -71.2
+  ],
+  [
+   -16.4,
+   -72.0
+  ],
+  [
+   -16.4,
+   -71.2
+  ]
+ ]
+}
