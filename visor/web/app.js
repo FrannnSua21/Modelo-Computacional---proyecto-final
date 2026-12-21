@@ -1034,7 +1034,7 @@ document.addEventListener('click', (e) => {
   if (b.dataset.region != null) setScope('region', Number(b.dataset.region));
   if (b.dataset.city != null) {
     const j = Number(b.dataset.city);
-    if (choosing) {
+    if (choosing && $('#cities').open) {
       reference = j;
       $('#cities').close();
       render();

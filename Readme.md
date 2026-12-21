@@ -6,6 +6,8 @@
 
 Universidad Nacional del Altiplano — Ingeniería de Sistemas
 
+[Informe en PDF](Informe/REDES%20NEURONALES%20Modelo%20Computacional/main.pdf) · [Fuentes LaTeX y capturas](Informe/Atlas-Termico-LaTeX.zip)
+
 ## Inicio rápido · Atlas WebGL
 
 Abre **run.bat** en Windows. El lanzador usa Python 3.10 o posterior con NumPy, prepara los datos, entrena el Transformer en CPU y abre una pestaña en tu navegador predeterminado. Requiere WebGL 2. No hay que ejecutar FastAPI, Vite ni npm. La primera instalación de NumPy requiere internet si falta el paquete.
@@ -21,14 +23,16 @@ El proceso de run.bat escucha únicamente en 127.0.0.1 y Windows asigna un puert
 
 1. Arrastra con el botón izquierdo para desplazar y con el derecho o Mayús para girar e inclinar. También puedes elegir la herramienta de giro. La rueda acerca al puntero. Con dos dedos puedes hacer zoom y desplazar. La brújula orienta al norte. R restablece la cámara y F amplía el mapa.
 2. Haz clic en una etiqueta como Puno para ver la ciudad o en el terreno para aislar una región. Pulsa el nombre sobre el gráfico para buscar una capital. Los botones Perú, Región y Ciudad conservan el periodo seleccionado. El icono de flechas opuestas compara la serie seleccionada con otra capital.
-3. Los colores fríos y cálidos corresponden a la escala numérica. La capa de temperatura muestra isotermas a intervalos de 5 °C. Los ajustes permiten ocultar líneas, límites y nombres, mostrar los 181 puntos o bajar el relieve a cero. El sombreado es topográfico. El puntero muestra el valor numérico.
-4. Reproduce las últimas 24 horas o los años de Historia. En Historia se pueden elegir ventanas de 12 meses, años naturales o un mes concreto en cada año. La anomalía usa 1991–2020 como referencia. Los archivos incluidos cubren enero de 1981 a noviembre de 2026. Las ventanas de 12 meses terminan en noviembre de cada año y la primera completa termina en 1982.
-5. El Transformer aparece junto al mapa. Entrada muestra las 12 horas usadas. Atención muestra los pesos calculados por la red. Pronóstico +1 h aplica la estimación sobre el mapa. Ver método despliega el cálculo y su validación en el mismo panel. En Historia permanece visible el pronóstico de la última descarga, con fecha propia. El modelo no reconstruye el clima histórico.
-6. El icono de cámara guarda un PNG. El botón de descarga junto al nombre exporta un CSV con los 181 puntos de la hora seleccionada o con el historial del país, las regiones y las 25 capitales.
+3. Activa Nubes para ver el vapor térmico. En Ajustes se controlan la animación y su densidad. Los colores fríos y cálidos corresponden a la escala numérica. La capa de temperatura muestra isotermas a intervalos de 5 °C. Los ajustes permiten ocultar líneas, límites y nombres, mostrar los 395 puntos o bajar el relieve a cero. El sombreado es topográfico. El puntero muestra el valor numérico.
+4. Mes a mes recorre los 551 meses con velocidad ajustable. Reproduce las últimas 24 horas o los años de Historia. En Historia se pueden elegir ventanas de 12 meses, años naturales o un mes concreto en cada año. La anomalía usa 1991–2020 como referencia. Los archivos incluidos cubren enero de 1981 a noviembre de 2026. Las ventanas de 12 meses terminan en noviembre de cada año y la primera completa termina en 1982.
+5. El Transformer muestra las doce entradas, los pesos de dos cabezas, la predicción y su validación. El control Ampliar centra el análisis. Ver en mapa proyecta el siguiente paso. En Historia la red mensual utiliza el cierre del periodo, incluso si el gráfico presenta medias anuales. Los primeros once meses no tienen suficiente contexto.
+6. El icono de cámara guarda un PNG. El botón de descarga junto al nombre exporta un CSV con los 395 puntos de la hora seleccionada o con el historial del país, las regiones y las 293 localidades.
 
-El valor de la ciudad corresponde al punto de consulta. Se representa sobre el área edificada de ESA WorldCover 2021, sin inferir diferencias entre calles. La media nacional y las regionales se ponderan por superficie. La red trabaja por punto. Los resultados y la atención de las regiones se agregan con los pesos de la interpolación espacial. El MAE global compara las últimas 12 predicciones de un paso con Open-Meteo. Consulta las [fuentes y límites](docs/data_sources.md).
+El valor de la ciudad corresponde al punto de consulta. Se representa sobre el área edificada de ESA WorldCover 2021, sin inferir diferencias entre calles. La media nacional y las regionales se ponderan por superficie. La red trabaja por punto. Los resultados y la atención de las regiones se agregan con los pesos de la interpolación espacial. El MAE global compara las últimas 12 predicciones de un paso con Open-Meteo o con NASA POWER según el modo. Consulta las [fuentes y límites](docs/data_sources.md).
 
 La conexión horaria se actualiza automáticamente. El archivo climático mensual se distribuye con el proyecto. Para probar la cámara se puede ejecutar **node --test tests/camera.mjs** con Node 24. El visor no necesita Node.
+
+En Puno, Región muestra 110 capitales distritales de 13 provincias. Filtra por provincia o busca el UBIGEO. El visor usa la última descarga válida o visor/web_sample.json. Para comprobar el código ejecuta python -m unittest discover -s tests -p "test_visor*.py".
 
 ## Visor OpenGL de escritorio anterior
 

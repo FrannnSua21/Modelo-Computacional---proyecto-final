@@ -44,3 +44,11 @@ El relieve urbano procede de Terrain Tiles a nivel 11. Para regenerar visor/citi
 ### Demostración
 
 El módulo opcional python -m scripts.record_atlas captura directamente el framebuffer de OpenGL y genera results/atlas.mp4 con imageio-ffmpeg. Para esta herramienta de desarrollo se necesita imageio-ffmpeg además de las bibliotecas del visor. El arranque normal no requiere FFmpeg.
+
+## Ampliación del atlas WebGL
+
+La versión web usa el [catálogo de capitales legales por UBIGEO de 2025](https://github.com/MichaelSuarez0/ubigeos_peru/blob/main/databases/municipalidades_centros_poblados_2025.csv). Conserva los centros originales de las 25 capitales regionales. Incorpora las demás capitales provinciales y las distritales de Puno. Los 293 puntos urbanos junto con 102 puntos complementarios separados de las localidades por más de 0,32 grados dan 395 consultas horarias a Open-Meteo. El archivo visor/web_sample.json se distribuye por separado. El archivo visor/web_latest.json es la caché. El módulo de escritorio conserva el conjunto anterior.
+
+Para regenerar el material WebGL se ejecuta python -m scripts.build_places --terrain --sample desde la raíz con internet, NumPy, Pillow y Rasterio. Las 268 mallas adicionales de visor/localities.npz usan Terrain Tiles y ESA WorldCover 2021 bajo las condiciones descritas arriba. Cada recorte adicional tiene 192 muestras por lado y abarca 5, 9 o 15 km. El vapor térmico ilustra temperatura y no mide viento ni nubes atmosféricas.
+
+Los modelos horarios y mensuales de visor/temporal.py se entrenan por separado en CPU. La evaluación local y la global usan los doce últimos objetivos de un paso. El entrenamiento horario reserva 24 objetivos y el mensual termina en diciembre de 2000. Los pesos de atención se agregan con las mismas ponderaciones espaciales que las temperaturas. Las predicciones no sustituyen el archivo mensual.

@@ -1596,3 +1596,9 @@ body.full main {
   grid-template-columns: 1fr;
   grid-template-rows: 1fr;
 }
+.track{position:relative}
+#strip{cursor:crosshair}
+#seekPreview{position:absolute;top:-32px;transform:translateX(-50%);white-space:nowrap;background:#282625;color:#f4e5d5;border:1px solid #574b40;padding:7px;border-radius:5px;font-size:12px;pointer-events:none}
+.inputBox .profile{padding-left:18px}
+.inputBox circle.selected{r:5px;fill:#fff4dc}
+#nearby strong,#rows strong,#temperature small{filter:brightness(1.25)}
